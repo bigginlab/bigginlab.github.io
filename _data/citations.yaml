@@ -1,1 +1,3167 @@
-[]
+# DO NOT EDIT, GENERATED AUTOMATICALLY
+
+- id: doi:10.1073/pnas.2611309123
+  title: Emergent mechanisms of proton-coupled transport from molecular simulations
+  authors:
+  - Jonathan D. Colburn
+  - Nithishwer M. Anand
+  - Philip C. Biggin
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2026-12-02'
+  link: https://doi.org/hcx5c3
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/wcms.70100
+  title: "Good Practices for Molecular Dynamics Simulations in the Era of\n      \
+    \              <scp>FAIR</scp>\n                    Data"
+  authors:
+  - Adam Hospital
+  - "Mi\u0142osz Wiecz\xF3r"
+  - "Samia Aci\u2010S\xE8che"
+  - Federica Battistini
+  - Sudarshan Behera
+  - "Adam Bella\xEFche"
+  - "Daniel Beltr\xE1n"
+  - Philip C. Biggin
+  - Lars V. Bock
+  - Massimiliano Bonomi
+  - Charles L. Brooks
+  - Giovanni Bussi
+  - Paolo Carloni
+  - Andrea Cavalli
+  - Matthieu Chavent
+  - Thomas Cheatham
+  - Christophe Chipot
+  - Preeti Choudhary
+  - Raquel Gama Lima Costa
+  - Franca Fraternali
+  - "Rodrigo Galindo\u2010Murillo"
+  - Tatiana Galochkina
+  - Vytautas Gapsys
+  - "James Gebbie\u2010Rayet"
+  - "Jean\u2010Christophe Gelly"
+  - "Josep Llu\xEDs Gelp\xED"
+  - Holger Gohlke
+  - Oriol Gracia i Carmona
+  - Bert L. de Groot
+  - Isabell Louise Grothaus
+  - "Helmut Grubm\xFCller"
+  - Xuhui Huang
+  - Wonpil Im
+  - Petter Johansson
+  - Jas Kalayan
+  - Yasaman Karami
+  - Jens Kleinjung
+  - Charles Laughton
+  - Pengfei Li
+  - Erik Lindahl
+  - Charlotte I. Lynch
+  - Alexander D. MacKerell
+  - Davide Mandelli
+  - Kenneth M. Merz
+  - Santiago Movilla
+  - "Mart\xED Municoy"
+  - Fathoni Musyaffa
+  - "G\xE1bor Nagy"
+  - Pablo Navarro
+  - Michael Shea O'Connor
+  - Andreas Oxenfarth
+  - Alberto Perez
+  - Linda Phan
+  - Pierre Poulain
+  - Imesh Ranaweera
+  - Harald Schwalbe
+  - "Israel Serrano\u2010Chac\xF3n"
+  - Alexey K. Shaytan
+  - Mateusz Sikora
+  - Namindu de Silva
+  - Paulo C. Telles de Souza
+  - "Ji\u0159i \u0160poner"
+  - Yuji Sugita
+  - Donghyuk Suh
+  - "I\xF1aki Tu\xF1\xF3n"
+  - Sameer Velankar
+  - Anna Wacker
+  - Carter J. Wilson
+  - Yang Zhang
+  - Kirill Zinovjev
+  - Modesto Orozco
+  publisher: WIREs Computational Molecular Science
+  date: '2026-11-01'
+  link: https://doi.org/hcx5c4
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jctc.6c01161
+  title: 'Improving ABFE
+
+    Calculations for GPCRs by Addressing
+
+    Errors in Apo-State Representation'
+  authors:
+  - Nithishwer Mouroug Anand
+  - Antonia-Florina Panescu
+  - Ronald M. A. Knegtel
+  - Ewa I. Chudyk
+  - Fabio Zuccotto
+  - Philip C. Biggin
+  publisher: 'Journal of Chemical Theory
+
+    and Computation'
+  date: '2026-09-28'
+  link: https://doi.org/hcx5c5
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-026-76870-0
+  title: 'Author Correction: Structural basis for prostaglandin and drug transport
+    via SLCO2A1'
+  authors:
+  - Chitra Joshi
+  - Justin C. Deme
+  - Yoshinobu Nakamura
+  - Wei-Tse Hsu
+  - Jonathan D. Goult
+  - Takafumi Kato
+  - Joanne L. Parker
+  - Philip C. Biggin
+  - Susan M. Lea
+  - Takeo Nakanishi
+  - Simon Newstead
+  publisher: Nature Communications
+  date: '2026-08-17'
+  link: https://doi.org/hcx5c6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv.15005916/v1
+  title: Membrane Deformation Enables Conduction in a Non-Membrane-Spanning Artificial
+    Ion Channel
+  authors:
+  - Eden J. Gage
+  - Philip C. Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2026-07-09'
+  link: https://doi.org/hcx5c7
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.2535398123
+  title: "A cannabidiol-sensitive region involved in the allosteric modulation of\
+    \ the \u03B17 nicotinic receptor"
+  authors:
+  - Juan Facundo Chrestia
+  - Franco Viscarra
+  - Philip C. Biggin
+  - Isabel Bermudez
+  - Cecilia Bouzat
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2026-06-15'
+  link: https://doi.org/hcx5c8
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv.15004580/v1
+  title: Improving ABFE Calculations for GPCRs by Addressing Errors in Apo-State Representation
+  authors:
+  - Nithishwer Mouroug Anand
+  - Antonia-Florina Panescu
+  - Ronald Knegtel
+  - Ewa Chudyk
+  - Fabio Zuccotto
+  - Philip C. Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2026-06-10'
+  link: https://doi.org/hcx5c9
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jctc.6c00246
+  title: Umbrella Sampling Workflows for Fast-Converging PMF Calculations without
+    Artificial WHAM Constraints
+  authors:
+  - Bjarne Feddersen
+  - Philip C. Biggin
+  publisher: Journal of Chemical Theory and Computation
+  date: '2026-05-06'
+  link: https://doi.org/hcx5db
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-026-70956-5
+  title: Structural basis for pH-responsive amino acid transport via SLC7A4.
+  authors:
+  - Dimitrios Kolokouris
+  - Anuja Bothra
+  - Takafumi Kato
+  - Yi C. Zeng
+  - Simon Lichtinger
+  - Joanne L. Parker
+  - Philip C. Biggin
+  - Simon Newstead
+  publisher: Nature Communications
+  date: '2026-03-28'
+  link: https://doi.org/hcx5dc
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-026-70227-3
+  title: Structural basis for prostaglandin and drug transport via SLCO2A1
+  authors:
+  - Chitra Joshi
+  - Justin C. Deme
+  - Yoshinobu Nakamura
+  - Wei-Tse Hsu
+  - Jonathan D. Goult
+  - Takafumi Kato
+  - Joanne L. Parker
+  - Philip C. Biggin
+  - Susan M. Lea
+  - Takeo Nakanishi
+  - Simon Newstead
+  publisher: Nature Communications
+  date: '2026-03-20'
+  link: https://doi.org/hcx5dd
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s44318-026-00710-6
+  title: Structural determinants for GPCR-mediated inhibition of TASK K2P channels
+    by diacylglycerol and its dysfunction in disease
+  authors:
+  - Thibault R H Jouen-Tachoire
+  - Peter Proks
+  - David Seiferth
+  - Kate Crowther
+  - Philip C Biggin
+  - Thomas Baukrowitz
+  - Marcus Schewe
+  - Stephen J Tucker
+  publisher: The EMBO Journal
+  date: '2026-02-25'
+  link: https://doi.org/hcx5df
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1126/sciadv.aeb2036
+  title: Structural basis for domain coupling in heteromeric glycine receptors revealed
+    by an atypical allosteric agonist
+  authors:
+  - Eric Gibbs
+  - Bjarne Feddersen
+  - Kayla J. Kindig
+  - David Seiferth
+  - Philip C. Biggin
+  - Sudha Chakrapani
+  publisher: Science Advances
+  date: '2026-02-13'
+  link: https://doi.org/hcx5dg
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-026-68941-z
+  title: Developments and challenges in hit progression within fragment-based drug
+    discovery
+  authors:
+  - Harold Grosjean
+  - Philip C. Biggin
+  publisher: Nature Communications
+  date: '2026-01-31'
+  link: https://doi.org/hcx5dh
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.64898/2026.01.07.698177
+  title: Structural mechanism of TRPC3 inhibition by a potent and selective antagonist
+  authors:
+  - Jodie Collingridge
+  - Bethan A. Cole
+  - John Liddle
+  - Kelly M. Gatfield
+  - Philip C. Biggin
+  - Esther B. E. Becker
+  publisher: openRxiv
+  date: '2026-01-08'
+  link: https://doi.org/hcx5dj
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/D6RA06238E
+  title: Membrane deformation supports ion conduction by the star of David [2]catenane
+  authors:
+  - Eden J. Gage
+  - Philip C. Biggin
+  publisher: RSC Advances
+  date: '2026-01-01'
+  link: https://doi.org/hcx5dk
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/D5SC04919A
+  title: "Structure\u2013activity relationships can be directly extracted from high-throughput\
+    \ crystallographic evaluation of fragment elaborations in crude reaction mixtures"
+  authors:
+  - Harold Grosjean
+  - Kate K. Fieseler
+  - "Rub\xE9n Sanchez-Garcia"
+  - Warren Thompson
+  - Charlotte M. Deane
+  - Frank von Delft
+  - Philip C. Biggin
+  publisher: Chemical Science
+  date: '2026-01-01'
+  link: https://doi.org/hcx5dm
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jcim.5c01848
+  title: Can AI-Predicted Complexes Teach Machine Learning to Compute Drug Binding
+    Affinity?
+  authors:
+  - Wei-Tse Hsu
+  - Savva Grevtsev
+  - Anna M. Herz
+  - Thomas Douglas
+  - Aniket Magarkar
+  - Philip C. Biggin
+  publisher: Journal of Chemical Information and Modeling
+  date: '2025-12-10'
+  link: https://doi.org/hcx5dn
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s42003-025-09143-z
+  title: Characterisation of an unusual nicotinic acetylcholine receptor subtype preferentially
+    sensitive to biogenic amines
+  authors:
+  - Eleanor L. Mitchell
+  - Emily B. Armstrong
+  - Franco Viscarra
+  - Isabel Bermudez
+  - Philip C. Biggin
+  - James A. Goodchild
+  - Andrew K. Jones
+  publisher: Communications Biology
+  date: '2025-12-12'
+  link: https://doi.org/hcx5dp
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.2512811122
+  title: Asymmetric gating of a homopentameric ion channel GLIC revealed by cryo-EM
+  authors:
+  - Zhuowen Li
+  - Nikhil Bharambe
+  - Kashmiri Manishrao Lande
+  - Bjarne Feddersen
+  - Asha Manikkoth Balakrishna
+  - Philip C. Biggin
+  - Giriraj Sahu
+  - Sandip Basak
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2025-10-23'
+  link: https://doi.org/hcx5dq
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.21203/rs.3.rs-7724528/v1
+  title: Structural basis for pH-responsive amino acid transport via SLC7A4
+  authors:
+  - Simon Newstead
+  - Dimitrios Kolokouris
+  - Anuja Bothra
+  - Takafumi Kato
+  - Yi Zeng
+  - Simon Lichtinger
+  - Joanne Parker
+  - Philip Biggin
+  publisher: Springer Science and Business Media LLC
+  date: '2025-10-01'
+  link: https://doi.org/hcx5dr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2025.08.04.668454
+  title: "Structural determinants for GqPCR-mediated inhibition of TASK K2P K\n  \
+    \                <sup>+</sup>\n                  channels and their dysfunction\
+    \ in disease"
+  authors:
+  - Thibault R. H. Jouen-Tachoire
+  - Peter Proks
+  - David Seiferth
+  - Kate Crowther
+  - Philip C. Biggin
+  - Thomas Baukrowitz
+  - Marcus Schewe
+  - Stephen J. Tucker
+  publisher: openRxiv
+  date: '2025-08-05'
+  link: https://doi.org/hcx5ds
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2025-1r6sv
+  title: "Advanced computational methods in protein simulations \u2014 A case study\
+    \ of enhanced sampling applied to membrane transporters"
+  authors:
+  - Jonathan Colburn
+  - Simon Lichtinger
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2025-04-09'
+  link: https://doi.org/hcx5dt
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s42004-025-01428-y
+  title: Narrowing the gap between machine learning scoring functions and free energy
+    perturbation using augmented data
+  authors:
+  - "\xCDsak Valsson"
+  - Matthew T. Warren
+  - Charlotte M. Deane
+  - Aniket Magarkar
+  - Garrett M. Morris
+  - Philip C. Biggin
+  publisher: Communications Chemistry
+  date: '2025-02-08'
+  link: https://doi.org/hcx5dv
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/D4FD00091A
+  title: Are we fitting data or noise? Analysing the predictive power of commonly
+    used datasets in drug-, materials-, and molecular-discovery
+  authors:
+  - Daniel Crusius
+  - Flaviu Cipcigan
+  - Philip C. Biggin
+  publisher: Faraday Discussions
+  date: '2025-01-01'
+  link: https://doi.org/hcx5dw
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1126/sciadv.adr5920
+  title: "Mechanisms underlying modulation of human GlyR\u03B13 by Zn\n          \
+    \  <sup>2+</sup>\n            and pH"
+  authors:
+  - Kayla Kindig
+  - Eric Gibbs
+  - David Seiferth
+  - Philip C. Biggin
+  - Sudha Chakrapani
+  publisher: Science Advances
+  date: '2024-12-20'
+  link: https://doi.org/hcx5dx
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jcim.4c01088
+  title: Analysis of Glycan Recognition by Concanavalin A Using Absolute Binding Free
+    Energy Calculations
+  authors:
+  - Sondos Musleh
+  - Irfan Alibay
+  - Philip C. Biggin
+  - Richard A. Bryce
+  publisher: Journal of Chemical Information and Modeling
+  date: '2024-10-16'
+  link: https://doi.org/hcx5dz
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-024-53096-6
+  title: Structural basis for antibiotic transport and inhibition in PepT2
+  authors:
+  - Joanne L. Parker
+  - Justin C. Deme
+  - Simon M. Lichtinger
+  - Gabriel Kuteyi
+  - Philip C. Biggin
+  - Susan M. Lea
+  - Simon Newstead
+  publisher: Nature Communications
+  date: '2024-10-09'
+  link: https://doi.org/hcx5d2
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.bpj.2024.07.010
+  title: Exploring the influence of pore shape on conductance and permeation
+  authors:
+  - David Seiferth
+  - Philip C. Biggin
+  publisher: Biophysical Journal
+  date: '2024-09-01'
+  link: https://doi.org/hcx5d3
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2024-9hwjs
+  title: Challenges of Absolute Binding Free Energies for Membrane Exposed Binding
+    Pockets
+  authors:
+  - Charlie Cook
+  - Irfan Alibay
+  - Nithishwer Anand Mouroug
+  - Ewa Chudyk
+  - Ron Knegtel
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2024-08-13'
+  link: https://doi.org/hcx5d4
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.2320153121
+  title: Plasticity of the selectivity filter is essential for permeation in lysosomal
+    TPC2 channels
+  authors:
+  - Afroditi-Maria Zaki
+  - "S\xFCleyman Selim \xC7\u0131naro\u011Flu"
+  - Taufiq Rahman
+  - Sandip Patel
+  - Philip C. Biggin
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2024-07-29'
+  link: https://doi.org/hcx5d5
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.7554/eLife.96507.3
+  title: The mechanism of mammalian proton-coupled peptide transporters
+  authors:
+  - Simon M Lichtinger
+  - Joanne L Parker
+  - Simon Newstead
+  - Philip C Biggin
+  publisher: eLife
+  date: '2024-07-23'
+  link: https://doi.org/hcx5d6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.7554/eLife.96507
+  title: The mechanism of mammalian proton-coupled peptide transporters
+  authors:
+  - Simon M Lichtinger
+  - Joanne L Parker
+  - Simon Newstead
+  - Philip C Biggin
+  publisher: eLife
+  date: '2024-07-23'
+  link: https://doi.org/hcx5d7
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jcim.4c00343
+  title: Automated Absolute Binding Free Energy Calculation Workflow for Drug Discovery
+  authors:
+  - Benjamin Ries
+  - Irfan Alibay
+  - Nithishwer Mouroug Anand
+  - Philip C. Biggin
+  - Aniket Magarkar
+  publisher: Journal of Chemical Information and Modeling
+  date: '2024-07-02'
+  link: https://doi.org/hcx5d8
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.str.2024.03.013
+  title: Molecular basis for pH sensing in the KDEL trafficking receptor
+  authors:
+  - Zhiyi Wu
+  - Kathryn Smith
+  - Andreas Gerondopoulos
+  - Tomoaki Sobajima
+  - Joanne L. Parker
+  - Francis A. Barr
+  - Simon Newstead
+  - Philip C. Biggin
+  publisher: Structure
+  date: '2024-07-01'
+  link: https://doi.org/hcx5d9
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2024-51t11
+  title: Analysis of protein-glycan recognition using absolute binding free energies
+  authors:
+  - Richard Bryce
+  - Irfan Alibay
+  - Philip Biggin
+  - Sondos Musleh
+  publisher: American Chemical Society (ACS)
+  date: '2024-06-24'
+  link: https://doi.org/hcx5fb
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2024-bth5z
+  title: How to make machine learning scoring functions competitive with FEP
+  authors:
+  - Matthew Warren
+  - "\xEDsak Valsson"
+  - Charlotte Deane
+  - Aniket Magarkar
+  - Garrett Morris
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2024-06-24'
+  link: https://doi.org/hcx5fc
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.7554/eLife.96507.2
+  title: The mechanism of mammalian proton-coupled peptide transporters
+  authors:
+  - Simon M Lichtinger
+  - Joanne L Parker
+  - Simon Newstead
+  - Philip C Biggin
+  publisher: eLife Sciences Publications, Ltd
+  date: '2024-06-19'
+  link: https://doi.org/hcx5fd
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.21203/rs.3.rs-4435259/v1
+  title: Structural basis for antibiotic transport and inhibition in PepT2, the mammalian
+    proton-coupled peptide transporter.
+  authors:
+  - Simon Newstead
+  - Joanne Parker
+  - Justin Deme
+  - Simon Lichtinger
+  - Gabriel Kuteyi
+  - Philip Biggin
+  - Susan Lea
+  publisher: Springer Science and Business Media LLC
+  date: '2024-05-30'
+  link: https://doi.org/hcx5ff
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2024-z0pz7
+  title: Are we fitting data or noise? Analysing the predictive power of commonly
+    used datasets in drug-, materials-, and molecular-discovery.
+  authors:
+  - Daniel Crusius
+  - Flaviu Cipcigan
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2024-05-08'
+  link: https://doi.org/hcx5fg
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2024.04.18.589791
+  title: Exploring the Influence of Pore Shape on Conductance and Permeation
+  authors:
+  - David Seiferth
+  - Philip C. Biggin
+  publisher: openRxiv
+  date: '2024-04-21'
+  link: https://doi.org/hcx5fh
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.7554/eLife.96507.1
+  title: The mechanism of mammalian proton-coupled peptide transporters
+  authors:
+  - Simon M Lichtinger
+  - Joanne L Parker
+  - Simon Newstead
+  - Philip C Biggin
+  publisher: eLife Sciences Publications, Ltd
+  date: '2024-04-16'
+  link: https://doi.org/hcx5fj
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-024-47370-w
+  title: Cryo-EM structures of prokaryotic ligand-gated ion channel GLIC provide insights
+    into gating in a lipid environment
+  authors:
+  - Nikhil Bharambe
+  - Zhuowen Li
+  - David Seiferth
+  - Asha Manikkoth Balakrishna
+  - Philip C. Biggin
+  - Sandip Basak
+  publisher: Nature Communications
+  date: '2024-04-05'
+  link: https://doi.org/hcx5fk
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acschemneuro.3c00797
+  title: "Selective Potentiation of the (\u03B14)<sub>3</sub>(\u03B22)<sub>2</sub>\
+    \ Nicotinic Acetylcholine Receptor Response by NS9283 Analogues"
+  authors:
+  - Rebecca Appiani
+  - Franco Viscarra
+  - Philip C. Biggin
+  - Isabel Bermudez
+  - Alessandro Giraudo
+  - Marco Pallavicini
+  - Cristiano Bolchi
+  publisher: ACS Chemical Neuroscience
+  date: '2024-03-21'
+  link: https://doi.org/hcx5fm
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1111/febs.17046
+  title: "Small\u2010molecule positive allosteric modulation of homomeric kainate\
+    \ receptors\n                    <scp>GluK1</scp>\n                    \u2010\
+    3: development of screening assays and insight into\n                    <scp>GluK3</scp>\n\
+    \                    structure"
+  authors:
+  - Yasmin Bay
+  - "Raminta Venskutonyt\u0117"
+  - Stine M. Frantsen
+  - Thor S. Thorsen
+  - Maria Musgaard
+  - Karla Frydenvang
+  - Pierre Francotte
+  - Bernard Pirotte
+  - Philip C. Biggin
+  - Anders S. Kristensen
+  - Thomas Boesen
+  - Darryl S. Pickering
+  - Michael Gajhede
+  - Jette S. Kastrup
+  publisher: The FEBS Journal
+  date: '2024-02-23'
+  link: https://doi.org/hcx5fn
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.jbc.2024.105717
+  title: Recovery from desensitization in GluA2 AMPA receptors is affected by a single
+    mutation in the N-terminal domain interface
+  authors:
+  - Andreas Haahr Larsen
+  - Amanda M. Perozzo
+  - Philip C. Biggin
+  - Derek Bowie
+  - Jette Sandholm Kastrup
+  publisher: Journal of Biological Chemistry
+  date: '2024-03-01'
+  link: https://doi.org/hcx5fp
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2024.02.04.578827
+  title: The mechanism of mammalian proton-coupled peptide transporters
+  authors:
+  - Simon M Lichtinger
+  - Joanne L Parker
+  - Simon Newstead
+  - Philip C Biggin
+  publisher: openRxiv
+  date: '2024-02-06'
+  link: https://doi.org/hcx5fq
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2023.11.02.565282
+  title: 'Small molecule positive allosteric modulation of homomeric kainate receptors
+    GluK1-3: Development of screening assays and insight into GluK3 structure'
+  authors:
+  - Yasmin Bay
+  - "Raminta Venskutonyt\u0117"
+  - Stine M. Frantsen
+  - Thor S. Thorsen
+  - Maria Musgaard
+  - Karla Frydenvang
+  - Pierre Francotte
+  - Bernard Pirotte
+  - Philip C. Biggin
+  - Anders S. Kristensen
+  - Thomas Boesen
+  - Darryl S. Pickering
+  - Michael Gajhede
+  - Jette S. Kastrup
+  publisher: openRxiv
+  date: '2023-11-02'
+  link: https://doi.org/hcx5fr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jcim.3c01041
+  title: "Computed Protein\u2013Protein Enthalpy Signatures as a Tool for Identifying\
+    \ Conformation Sampling Problems"
+  authors:
+  - "S\xFCleyman Selim \xC7\u0131naro\u011Flu"
+  - Philip C. Biggin
+  publisher: Journal of Chemical Information and Modeling
+  date: '2023-09-28'
+  link: https://doi.org/g7qnxs
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acschemneuro.3c00225
+  title: "Side Groups Convert the \u03B17 Nicotinic Receptor Agonist Ether Quinuclidine\
+    \ into a Type I Positive Allosteric Modulator"
+  authors:
+  - Franco Viscarra
+  - Juan Facundo Chrestia
+  - Yaima Sanchez
+  - "Edwin G. P\xE9rez"
+  - Philip C. Biggin
+  - Cecilia Bouzat
+  - Isabel Bermudez
+  - "Jhon J. L\xF3pez"
+  publisher: ACS Chemical Neuroscience
+  date: '2023-08-03'
+  link: https://doi.org/hcx5fs
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jctc.3c00140
+  title: 'Tackling Hysteresis in Conformational Sampling: How to Be Forgetful with
+    MEMENTO'
+  authors:
+  - Simon M. Lichtinger
+  - Philip C. Biggin
+  publisher: Journal of Chemical Theory and Computation
+  date: '2023-06-07'
+  link: https://doi.org/hcx5ft
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-023-37106-7
+  title: Conformational transitions and allosteric modulation in a heteromeric glycine
+    receptor
+  authors:
+  - Eric Gibbs
+  - Emily Klemm
+  - David Seiferth
+  - Arvind Kumar
+  - Serban L. Ilca
+  - Philip C. Biggin
+  - Sudha Chakrapani
+  publisher: Nature Communications
+  date: '2023-03-13'
+  link: https://doi.org/hcx5fv
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2023.01.28.525919
+  title: "Tackling hysteresis in conformational sampling \u2014 how to be forgetful\
+    \ with MEMENTO"
+  authors:
+  - Simon M. Lichtinger
+  - Philip C. Biggin
+  publisher: openRxiv
+  date: '2023-01-30'
+  link: https://doi.org/gs2mrp
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/D3CP00479A
+  title: Limitations of non-polarizable force fields in describing anion binding poses
+    in non-polar synthetic hosts
+  authors:
+  - David Seiferth
+  - Stephen J. Tucker
+  - Philip C. Biggin
+  publisher: Physical Chemistry Chemical Physics
+  date: '2023-01-01'
+  link: https://doi.org/hcx5fw
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/D3DD00053B
+  title: "MacroConf \u2013 dataset &amp; workflows to assess cyclic peptide solution\
+    \ structures"
+  authors:
+  - Daniel Crusius
+  - Jason R. Schnell
+  - Flaviu Cipcigan
+  - Philip C. Biggin
+  publisher: Digital Discovery
+  date: '2023-01-01'
+  link: https://doi.org/hcx5fx
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/D2SC06471E
+  title: "The role of loop dynamics in the prediction of ligand\u2013protein binding\
+    \ enthalpy"
+  authors:
+  - "S\xFCleyman Selim \xC7\u0131naro\u011Flu"
+  - Philip C. Biggin
+  publisher: Chemical Science
+  date: '2023-01-01'
+  link: https://doi.org/hcx5fz
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1085/jgp.202213210
+  title: When is a hydrophobic gate not a hydrophobic gate?
+  authors:
+  - David Seiferth
+  - Philip C. Biggin
+  - Stephen J. Tucker
+  publisher: Journal of General Physiology
+  date: '2022-10-26'
+  link: https://doi.org/hcx5f2
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s42004-022-00721-4
+  title: Evaluating the use of absolute binding free energy in the fragment optimisation
+    process
+  authors:
+  - Irfan Alibay
+  - Aniket Magarkar
+  - Daniel Seeliger
+  - Philip Charles Biggin
+  publisher: Communications Chemistry
+  date: '2022-09-05'
+  link: https://doi.org/hcx5f3
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-022-32594-5
+  title: Structural basis for cannabinoid-induced potentiation of alpha1-glycine receptors
+    in lipid nanodiscs
+  authors:
+  - Arvind Kumar
+  - Kayla Kindig
+  - Shanlin Rao
+  - Afroditi-Maria Zaki
+  - Sandip Basak
+  - Mark S. P. Sansom
+  - Philip C. Biggin
+  - Sudha Chakrapani
+  publisher: Nature Communications
+  date: '2022-08-18'
+  link: https://doi.org/hcx5f4
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmc:PMC7613667
+  title: 'Scoring Functions for Protein-Ligand Binding Affinity Prediction using Structure-Based
+    Deep Learning: A Review'
+  authors:
+  - Rocco Meli
+  - Garrett M Morris
+  - Philip C Biggin
+  publisher: Frontiers in bioinformatics
+  date: '2022-06-17'
+  link: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7613667/
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41594-022-00772-0
+  title: Structural insights into binding of therapeutic channel blockers in NMDA
+    receptors
+  authors:
+  - Tsung-Han Chou
+  - Max Epstein
+  - Kevin Michalski
+  - Eve Fine
+  - Philip C. Biggin
+  - Hiro Furukawa
+  publisher: Nature Structural &amp; Molecular Biology
+  date: '2022-05-30'
+  link: https://doi.org/hcx5f5
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1085/jgp.202112906
+  title: Spliced isoforms of the cardiac Nav1.5 channel modify channel activation
+    by distinct structural mechanisms
+  authors:
+  - Adamo S. Mancino
+  - William G. Glass
+  - Yuhao Yan
+  - Philip C. Biggin
+  - Derek Bowie
+  publisher: Journal of General Physiology
+  date: '2022-03-17'
+  link: https://doi.org/hcx5f6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acschemneuro.1c00029
+  title: Binding and Activation of Serotonergic G-Protein Coupled Receptors by the
+    Multimodal Antidepressant Vortioxetine
+  authors:
+  - Lucy Kate Ladefoged
+  - Rebekka Koch
+  - Philip C. Biggin
+  - "Birgit Schi\xF8tt"
+  publisher: ACS Chemical Neuroscience
+  date: '2022-03-29'
+  link: https://doi.org/hbn4v5
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jctc.1c01251
+  title: Correction Schemes for Absolute Binding Free Energies Involving Lipid Bilayers
+  authors:
+  - Zhiyi Wu
+  - Philip C. Biggin
+  publisher: Journal of Chemical Theory and Computation
+  date: '2022-03-22'
+  link: https://doi.org/hcx5f7
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/s10822-022-00452-7
+  title: 'SAMPL7 protein-ligand challenge: A community-wide evaluation of computational
+    methods against fragment screening and pose-prediction'
+  authors:
+  - Harold Grosjean
+  - "Mehtap I\u015F\u0131k"
+  - Anthony Aimon
+  - David Mobley
+  - John Chodera
+  - Frank von Delft
+  - Philip C Biggin
+  publisher: Journal of Computer-Aided Molecular Design
+  date: '2022-04-01'
+  link: https://doi.org/gqcv4s
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2022-cw2kq-v3
+  title: Evaluating the use of absolute binding free energy in the fragment optimization
+    process.
+  authors:
+  - Irfan Alibay
+  - Aniket Magarkar
+  - Daniel Seeliger
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2022-02-01'
+  link: https://doi.org/hcx5f8
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2022-cw2kq-v2
+  title: Evaluating the use of absolute binding free energy in the fragment optimization
+    process.
+  authors:
+  - Irfan Alibay
+  - Aniket Magarkar
+  - Daniel Seeliger
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2022-01-31'
+  link: https://doi.org/g3624g
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv-2022-cw2kq
+  title: Evaluating the use of absolute binding free energy in the fragment optimization
+    process.
+  authors:
+  - Irfan Alibay
+  - Aniket Magarkar
+  - Daniel Seeliger
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2022-01-16'
+  link: https://doi.org/hcx5f9
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-021-27414-1
+  title: "Molecular basis for redox control by the human cystine/glutamate antiporter\
+    \ system xc\u2212"
+  authors:
+  - Joanne L. Parker
+  - Justin C. Deme
+  - Dimitrios Kolokouris
+  - Gabriel Kuteyi
+  - Philip C. Biggin
+  - Susan M. Lea
+  - Simon Newstead
+  publisher: Nature Communications
+  date: '2021-12-08'
+  link: https://doi.org/gp66md
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1186/s13321-021-00536-w
+  title: Learning protein-ligand binding affinity with atomic environment vectors
+  authors:
+  - Rocco Meli
+  - Andrew Anighoro
+  - Mike J. Bodkin
+  - Garrett M. Morris
+  - Philip C. Biggin
+  publisher: Journal of Cheminformatics
+  date: '2021-08-14'
+  link: https://doi.org/gpmwp6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pone.0256070
+  title: The structure of nontypeable Haemophilus influenzae SapA in a closed conformation
+    reveals a constricted ligand-binding cavity and a novel RNA binding motif
+  authors:
+  - Petra Lukacik
+  - C. David Owen
+  - Gemma Harris
+  - Jani Reddy Bolla
+  - Sarah Picaud
+  - Irfan Alibay
+  - Joanne E. Nettleship
+  - Louise E. Bird
+  - Raymond J. Owens
+  - Philip C. Biggin
+  - Panagis Filippakopoulos
+  - Carol V. Robinson
+  - Martin A. Walsh
+  publisher: PLOS ONE
+  date: '2021-10-15'
+  link: https://doi.org/hcx5gb
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1126/sciadv.abh3355
+  title: Cryo-EM structure of PepT2 reveals structural basis for proton-coupled peptide
+    and prodrug transport in mammals
+  authors:
+  - Joanne L. Parker
+  - Justin C. Deme
+  - Zhiyi Wu
+  - Gabriel Kuteyi
+  - Jiandong Huo
+  - Raymond J. Owens
+  - Philip C. Biggin
+  - Susan M. Lea
+  - Simon Newstead
+  publisher: Science Advances
+  date: '2021-08-27'
+  link: https://doi.org/gnbtz2
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41586-021-03579-z
+  title: Structural basis of antifolate recognition and transport by PCFT
+  authors:
+  - Joanne L. Parker
+  - Justin C. Deme
+  - Gabriel Kuteyi
+  - Zhiyi Wu
+  - Jiandong Huo
+  - I. David Goldman
+  - Raymond J. Owens
+  - Philip C. Biggin
+  - Susan M. Lea
+  - Simon Newstead
+  publisher: Nature
+  date: '2021-05-26'
+  link: https://doi.org/gj7j8c
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.7554/eLife.68380
+  title: A signal capture and proofreading mechanism for the KDEL-receptor explains
+    selectivity and dynamic range in ER retrieval
+  authors:
+  - Andreas Gerondopoulos
+  - "Philipp Br\xE4uer"
+  - Tomoaki Sobajima
+  - Zhiyi Wu
+  - Joanne L Parker
+  - Philip C Biggin
+  - Francis A Barr
+  - Simon Newstead
+  publisher: eLife
+  date: '2021-06-17'
+  link: https://doi.org/g5jjhz
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.toxlet.2021.01.013
+  title: Molecular determinants of binding of non-oxime bispyridinium nerve agent
+    antidote compounds to the adult muscle nAChR
+  authors:
+  - Max Epstein
+  - Karan Bali
+  - Thomas J. Piggot
+  - A. Christopher Green
+  - Christopher M. Timperley
+  - Mike Bird
+  - John E.H. Tattersall
+  - Isabel Bermudez
+  - Philip C. Biggin
+  publisher: Toxicology Letters
+  date: '2021-04-01'
+  link: https://doi.org/hcx5gc
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2021.03.21.436307
+  title: A baton-relay and proofreading mechanism for selective ER retrieval signal
+    capture by the KDEL receptor
+  authors:
+  - Andreas Gerondopoulos
+  - "Philipp Br\xE4uer"
+  - Tomoaki Sobajima
+  - Zhiyi Wu
+  - Joanne L. Parker
+  - Philip C. Biggin
+  - Francis A. Barr
+  - Simon Newstead
+  publisher: openRxiv
+  date: '2021-03-23'
+  link: https://doi.org/hcx5gd
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jpcb.0c11383
+  title: "Evaluating the Performance of Water Models with Host\u2013Guest Force Fields\
+    \ in Binding Enthalpy Calculations for Cucurbit[7]uril\u2013Guest Systems"
+  authors:
+  - "S\xFCleyman Selim \xC7\u0131naro\u011Flu"
+  - Philip C. Biggin
+  publisher: The Journal of Physical Chemistry B
+  date: '2021-02-04'
+  link: https://doi.org/hcx5gf
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pcbi.1007856
+  title: State-dependent protein-lipid interactions of a pentameric ligand-gated ion
+    channel in a neuronal membrane
+  authors:
+  - "Marc A. D\xE4mgen"
+  - Philip C. Biggin
+  publisher: PLOS Computational Biology
+  date: '2021-02-11'
+  link: https://doi.org/gsw9qp
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2021.01.05.425370
+  title: Binding and activation of serotonergic G-protein coupled receptors by the
+    multimodal antidepressant vortioxetine
+  authors:
+  - Lucy Kate Ladefoged
+  - Rebekka Koch
+  - Philip C. Biggin
+  - "Birgit Schi\xF8tt"
+  publisher: openRxiv
+  date: '2021-01-06'
+  link: https://doi.org/hcx5gg
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.26434/chemrxiv.13469625.v1
+  title: Learning Protein-Ligand Binding Affinity with Atomic Environment Vectors
+  authors:
+  - Rocco Meli
+  - Andrew Anighoro
+  - Mike Bodkin
+  - Garrett Morris
+  - Philip Biggin
+  publisher: American Chemical Society (ACS)
+  date: '2020-12-22'
+  link: https://doi.org/hcx5gh
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1074/jbc.RA120.014780
+  title: Identification of compounds that bind the centriolar protein SAS-6 and inhibit
+    its oligomerization
+  authors:
+  - Julia M.C. Busch
+  - Minos-Timotheos Matsoukas
+  - Maria Musgaard
+  - Georgios A. Spyroulias
+  - Philip C. Biggin
+  - Ioannis Vakonakis
+  publisher: Journal of Biological Chemistry
+  date: '2020-12-01'
+  link: https://doi.org/hcx5gj
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1186/s13321-020-00455-2
+  title: 'spyrmsd: symmetry-corrected RMSD calculations in Python'
+  authors:
+  - Rocco Meli
+  - Philip C. Biggin
+  publisher: Journal of Cheminformatics
+  date: '2020-08-31'
+  link: https://doi.org/gprj7x
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.molcel.2020.06.013
+  title: Structure of the Inhibited State of the Sec Translocon
+  authors:
+  - "Samuel F. G\xE9rard"
+  - Belinda S. Hall
+  - Afroditi M. Zaki
+  - Katherine A. Corfield
+  - Peter U. Mayerhofer
+  - Catia Costa
+  - Daniel K. Whelligan
+  - Philip C. Biggin
+  - Rachel E. Simmonds
+  - Matthew K. Higgins
+  publisher: Molecular Cell
+  date: '2020-08-01'
+  link: https://doi.org/hcx5gk
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2020.07.18.209858
+  title: The KDEL Trafficking Receptor Exploits pH to Tune the Strength of an Unusual
+    Short Hydrogen Bond
+  authors:
+  - Zhiyi Wu
+  - Simon Newstead
+  - Philip C. Biggin
+  publisher: openRxiv
+  date: '2020-07-18'
+  link: https://doi.org/hcx5gm
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2020.06.11.145466
+  title: "Structural correlates of human muscle nicotinic acetylcholine receptor subunit\
+    \ assembly mediated by \u03B4(+) interface residues"
+  authors:
+  - Max Epstein
+  - Susan Maxwell
+  - Thomas J. Piggot
+  - David Beeson
+  - Isabel Bermudez
+  - Philip C. Biggin
+  publisher: openRxiv
+  date: '2020-06-12'
+  link: https://doi.org/hcx5gn
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.str.2020.04.021
+  title: "Comment on \u201COn the Functional Annotation of Open-Channel Structures\
+    \ in the Glycine Receptor\u201D"
+  authors:
+  - "Marc A. D\xE4mgen"
+  - Afroditi Maria Zaki
+  - Philip C. Biggin
+  publisher: Structure
+  date: '2020-06-01'
+  link: https://doi.org/hcx5gp
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2020.04.07.029603
+  title: State-dependent protein-lipid interactions of a pentameric ligand-gated ion
+    channel in a neuronal membrane
+  authors:
+  - "Marc A. D\xE4mgen"
+  - Philip C. Biggin
+  publisher: openRxiv
+  date: '2020-04-07'
+  link: https://doi.org/gk254r
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.str.2019.10.019
+  title: A Refined Open State of the Glycine Receptor Obtained via Molecular Dynamics
+    Simulations
+  authors:
+  - "Marc A. D\xE4mgen"
+  - Philip C. Biggin
+  publisher: Structure
+  date: '2020-01-01'
+  link: https://doi.org/gqfscf
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.1908284116
+  title: Muscle acetylcholine receptor conversion into chloride conductance at positive
+    potentials by a single mutation
+  authors:
+  - Hakan Cetin
+  - Max Epstein
+  - Wei W. Liu
+  - Susan Maxwell
+  - Pedro M. Rodriguez Cruz
+  - Judith Cossins
+  - Angela Vincent
+  - Richard Webster
+  - Philip C. Biggin
+  - David Beeson
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2019-09-30'
+  link: https://doi.org/hcx5gq
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/668830
+  title: A Refined Open State of the Glycine Receptor Obtained Via Molecular Dynamics
+    Simulations
+  authors:
+  - "Marc A. D\xE4mgen"
+  - Philip C. Biggin
+  publisher: openRxiv
+  date: '2019-06-12'
+  link: https://doi.org/gkwvjj
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/wcms.1393
+  title: 'Biomolecular simulations: From dynamics and mechanisms to computational
+    assays of biological activity'
+  authors:
+  - David J. Huggins
+  - Philip C. Biggin
+  - "Marc A. D\xE4mgen"
+  - Jonathan W. Essex
+  - Sarah A. Harris
+  - Richard H. Henchman
+  - Syma Khalid
+  - Antonija Kuzmanic
+  - Charles A. Laughton
+  - Julien Michel
+  - Adrian J. Mulholland
+  - Edina Rosta
+  - Mark S. P. Sansom
+  - Marc W. van der Kamp
+  publisher: WIREs Computational Molecular Science
+  date: '2018-09-27'
+  link: https://doi.org/gf2p4r
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.neulet.2018.03.004
+  title: 'Computational methods to examine conformational changes and ligand-binding
+    properties: Examples in neurobiology'
+  authors:
+  - "Marc A. D\xE4mgen"
+  - Philip C. Biggin
+  publisher: Neuroscience Letters
+  date: '2019-05-01'
+  link: https://doi.org/hcx5gr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/606913
+  title: Proton-control of transitions in an amino-acid transporter
+  authors:
+  - Z. Wu
+  - I. Alibay
+  - S. Newstead
+  - P. C. Biggin
+  publisher: openRxiv
+  date: '2019-04-11'
+  link: https://doi.org/gkt4gg
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41598-019-40294-2
+  title: A dynamically interacting flexible loop assists oligomerisation of the Caenorhabditis
+    elegans centriolar protein SAS-6
+  authors:
+  - Julia M. C. Busch
+  - "Mich\xE8le C. Erat"
+  - Iris D. Blank
+  - Maria Musgaard
+  - Philip C. Biggin
+  - Ioannis Vakonakis
+  publisher: Scientific Reports
+  date: '2019-03-05'
+  link: https://doi.org/hcx5gs
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s42004-018-0019-x
+  title: Large-scale analysis of water stability in bromodomain binding pockets with
+    grand canonical Monte Carlo
+  authors:
+  - Matteo Aldeghi
+  - Gregory A. Ross
+  - Michael J. Bodkin
+  - Jonathan W. Essex
+  - Stefan Knapp
+  - Philip C. Biggin
+  publisher: Communications Chemistry
+  date: '2018-04-05'
+  link: https://doi.org/gdnpm6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/263038
+  title: Substrate conformational dynamics drive structure-specific recognition of
+    gapped DNA by DNA polymerase
+  authors:
+  - Timothy D. Craggs
+  - Marko Sustarsic
+  - Anne Plochowietz
+  - Majid Mosayebi
+  - Hendrik Kaju
+  - Andrew Cuthbert
+  - Johannes Hohlbein
+  - Laura Domicevica
+  - Philip C. Biggin
+  - Jonathan P. K. Doye
+  - Achillefs N. Kapanidis
+  publisher: openRxiv
+  date: '2018-02-10'
+  link: https://doi.org/gkw3f2
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-1-4939-7756-7_11
+  title: "Absolute Alchemical Free Energy Calculations for Ligand Binding: A Beginner\u2019\
+    s Guide"
+  authors:
+  - Matteo Aldeghi
+  - Joseph P. Bluck
+  - Philip C. Biggin
+  publisher: Methods in Molecular Biology
+  date: '2018-01-01'
+  link: https://doi.org/gpxj2k
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.bmc.2018.05.003
+  title: 'BET bromodomain ligands: Probing the WPF shelf to improve BRD4 bromodomain
+    affinity and metabolic stability'
+  authors:
+  - Laura E. Jennings
+  - Matthias Schiedel
+  - David S. Hewings
+  - Sarah Picaud
+  - Corentine M.C. Laurin
+  - Paul A. Bruno
+  - Joseph P. Bluck
+  - Amy R. Scorah
+  - Larissa See
+  - Jessica K. Reynolds
+  - Mustafa Moroglu
+  - Ishna N. Mistry
+  - Amy Hicks
+  - Pavel Guzanov
+  - James Clayton
+  - Charles N.G. Evans
+  - Giulia Stazi
+  - Philip C. Biggin
+  - Anna K. Mapp
+  - Ester M. Hammond
+  - Philip G. Humphreys
+  - Panagis Filippakopoulos
+  - Stuart J. Conway
+  publisher: Bioorganic &amp; Medicinal Chemistry
+  date: '2018-07-01'
+  link: https://doi.org/gdq5w6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-1-4939-7465-8_6
+  title: 'GPCRs: What Can We Learn from Molecular Dynamics Simulations?'
+  authors:
+  - Naushad Velgy
+  - George Hedger
+  - Philip C. Biggin
+  publisher: Methods in Molecular Biology
+  date: '2017-11-30'
+  link: https://doi.org/g76gfh
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.neuropharm.2017.06.030
+  title: Insights into channel dysfunction from modelling and molecular dynamics simulations
+  authors:
+  - Maria Musgaard
+  - Teresa Paramo
+  - Laura Domicevica
+  - Ole Juul Andersen
+  - Philip C. Biggin
+  publisher: Neuropharmacology
+  date: '2018-04-01'
+  link: https://doi.org/gdff8g
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.jmgm.2017.12.022
+  title: Multiscale molecular dynamics simulations of lipid interactions with P-glycoprotein
+    in a complex membrane
+  authors:
+  - Laura Domicevica
+  - "Heidi Kolds\xF8"
+  - Philip C. Biggin
+  publisher: Journal of Molecular Graphics and Modelling
+  date: '2018-03-01'
+  link: https://doi.org/gdbgj7
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/s12035-018-1174-x
+  title: Oxidation Resistance 1 Modulates Glycolytic Pathways in the Cerebellum via
+    an Interaction with Glucose-6-Phosphate Isomerase
+  authors:
+  - "Matt\xE9a J. Finelli"
+  - Teresa Paramo
+  - Elisabete Pires
+  - Brent J. Ryan
+  - Richard Wade-Martins
+  - Philip C. Biggin
+  - James McCullagh
+  - Peter L. Oliver
+  publisher: Molecular Neurobiology
+  date: '2018-06-15'
+  link: https://doi.org/hcx5gt
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jcim.7b00347
+  title: "Statistical Analysis on the Performance of Molecular Mechanics Poisson\u2013\
+    Boltzmann Surface Area versus Absolute Binding Free Energy Calculations: Bromodomains\
+    \ as a Case Study"
+  authors:
+  - Matteo Aldeghi
+  - Michael J. Bodkin
+  - Stefan Knapp
+  - Philip C. Biggin
+  publisher: Journal of Chemical Information and Modeling
+  date: '2017-08-24'
+  link: https://doi.org/gbtnr5
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pone.0172743
+  title: 'Waterdock 2.0: Water placement prediction for Holo-structures with a pymol
+    plugin'
+  authors:
+  - Akshay Sridhar
+  - Gregory A. Ross
+  - Philip C. Biggin
+  publisher: PLOS ONE
+  date: '2017-02-24'
+  link: https://doi.org/f9rn9v
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/jacs.6b11467
+  title: 'Predictions
+
+    of Ligand Selectivity from Absolute Binding
+
+    Free Energy Calculations'
+  authors:
+  - Matteo Aldeghi
+  - Alexander Heifetz
+  - Michael J. Bodkin
+  - Stefan Knapp
+  - Philip C. Biggin
+  publisher: Journal of the American Chemical Society
+  date: '2016-12-23'
+  link: https://doi.org/f9kr6h
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/B978-0-12-409547-2.12343-1
+  title: Advances in Molecular Simulation
+  authors:
+  - M. Aldeghi
+  - P.C. Biggin
+  publisher: Comprehensive Medicinal Chemistry III
+  date: '2017-01-01'
+  link: https://doi.org/hcx5gv
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/9781782626695-00237
+  title: Computational Studies of Receptors
+  authors:
+  - Maria Musgaard
+  - Philip C. Biggin
+  publisher: Computational Biophysics of Membrane Proteins
+  date: '2016-12-05'
+  link: https://doi.org/hcx5gw
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/nsmb.3477
+  title: Crystal structures of a GABAA-receptor chimera reveal new endogenous neurosteroid-binding
+    sites
+  authors:
+  - Duncan Laverty
+  - Philip Thomas
+  - Martin Field
+  - Ole J Andersen
+  - Matthew G Gold
+  - Philip C Biggin
+  - Marc Gielen
+  - Trevor G Smart
+  publisher: Nature Structural &amp; Molecular Biology
+  date: '2017-10-02'
+  link: https://doi.org/dhxw
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.bpj.2017.08.047
+  title: Functional Validation of Heteromeric Kainate Receptor Models
+  authors:
+  - Teresa Paramo
+  - Patricia M.G.E. Brown
+  - Maria Musgaard
+  - Derek Bowie
+  - Philip C. Biggin
+  publisher: Biophysical Journal
+  date: '2017-11-01'
+  link: https://doi.org/gcnrqx
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.jmgm.2017.09.002
+  title: "Publisher\u2019s note"
+  authors: []
+  publisher: Journal of Molecular Graphics and Modelling
+  date: '2017-10-01'
+  link: https://doi.org/gs5rj8
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1074/jbc.M116.751206
+  title: "Role of the Cys Loop and Transmembrane Domain in the Allosteric Modulation\
+    \ of \u03B14\u03B22 Nicotinic Acetylcholine Receptors"
+  authors:
+  - Constanza Alcaino
+  - Maria Musgaard
+  - Teresa Minguez
+  - Simone Mazzaferro
+  - Manuel Faundez
+  - Patricio Iturriaga-Vasquez
+  - Philip C. Biggin
+  - Isabel Bermudez
+  publisher: Journal of Biological Chemistry
+  date: '2017-01-01'
+  link: https://doi.org/f9m5vs
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1074/jbc.M116.767616
+  title: "The Startle Disease Mutation E103K Impairs Activation of Human Homomeric\
+    \ \u03B11 Glycine Receptors by Disrupting an Intersubunit Salt Bridge across the\
+    \ Agonist Binding Site"
+  authors:
+  - Fatemah Safar
+  - Elliot Hurdiss
+  - Marios Erotocritou
+  - Timo Greiner
+  - Remigijus Lape
+  - Mark W. Irvine
+  - Guangyu Fang
+  - David Jane
+  - Rilei Yu
+  - "Marc A. D\xE4mgen"
+  - Philip C. Biggin
+  - Lucia G. Sivilotti
+  publisher: Journal of Biological Chemistry
+  date: '2017-03-01'
+  link: https://doi.org/f9z9mx
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.coph.2016.06.004
+  title: Guiding lead optimization with GPCR structure modeling and molecular dynamics
+  authors:
+  - Alexander Heifetz
+  - Tim James
+  - Inaki Morao
+  - Michael J Bodkin
+  - Philip C. Biggin
+  publisher: Current Opinion in Pharmacology
+  date: '2016-10-01'
+  link: https://doi.org/ggf649
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3389/fmolb.2016.00021
+  title: A Numbering System for MFS Transporter Proteins
+  authors:
+  - Joanna Lee
+  - Zara A. Sands
+  - Philip C. Biggin
+  publisher: Frontiers in Molecular Biosciences
+  date: '2016-06-02'
+  link: https://doi.org/hcx5gx
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/C5SC02678D
+  title: Accurate calculation of the absolute free energy of binding for drug molecules
+  authors:
+  - Matteo Aldeghi
+  - Alexander Heifetz
+  - Michael J. Bodkin
+  - Stefan Knapp
+  - Philip C. Biggin
+  publisher: Chemical Science
+  date: '2016-01-01'
+  link: https://doi.org/gft9nr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acschembio.5b01045
+  title: Application of an Integrated GPCR SAR-Modeling Platform To Explain the Activation
+    Selectivity of Human 5-HT<sub>2C</sub> over 5-HT<sub>2B</sub>
+  authors:
+  - Alexander Heifetz
+  - R. Ian Storer
+  - Gordon McMurray
+  - Tim James
+  - Inaki Morao
+  - Matteo Aldeghi
+  - Mike J. Bodkin
+  - Philip C. Biggin
+  publisher: ACS Chemical Biology
+  date: '2016-03-07'
+  link: https://doi.org/f9txd4
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-3-319-35072-1_12
+  title: 'Beyond Membrane Protein Structure: Drug Discovery, Dynamics and Difficulties'
+  authors:
+  - Philip C. Biggin
+  - Matteo Aldeghi
+  - Michael J. Bodkin
+  - Alexander Heifetz
+  publisher: Advances in Experimental Medicine and Biology
+  date: '2016-01-01'
+  link: https://doi.org/hcx5gz
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.neuron.2016.01.038
+  title: Distinct Structural Pathways Coordinate the Activation of AMPA Receptor-Auxiliary
+    Subunit Complexes
+  authors:
+  - "G.\_Brent Dawe"
+  - Maria Musgaard
+  - "Mark\_R.P. Aurousseau"
+  - Naushaba Nayeem
+  - Tim Green
+  - "Philip\_C. Biggin"
+  - Derek Bowie
+  publisher: Neuron
+  date: '2016-03-01'
+  link: https://doi.org/f8g3gv
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1113/JP271690
+  title: "Kainate receptor pore\u2010forming and auxiliary subunits regulate channel\
+    \ block by a novel mechanism"
+  authors:
+  - Patricia M. G. E. Brown
+  - Mark R. P. Aurousseau
+  - Maria Musgaard
+  - Philip C. Biggin
+  - Derek Bowie
+  publisher: The Journal of Physiology
+  date: '2016-02-02'
+  link: https://doi.org/f8g4pb
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acschemneuro.5b00298
+  title: Role of an Absolutely Conserved Tryptophan Pair in the Extracellular Domain
+    of Cys-Loop Receptors
+  authors:
+  - Nina Braun
+  - Timothy Lynagh
+  - Rilei Yu
+  - Philip C. Biggin
+  - Stephan A. Pless
+  publisher: ACS Chemical Neuroscience
+  date: '2016-01-29'
+  link: https://doi.org/f9fdxr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jcim.6b00297
+  title: Steered Molecular Dynamics Simulations Predict Conformational Stability of
+    Glutamate Receptors
+  authors:
+  - Maria Musgaard
+  - Philip C. Biggin
+  publisher: Journal of Chemical Information and Modeling
+  date: '2016-08-12'
+  link: https://doi.org/f86bn8
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jcim.5b00644
+  title: "The Fragment Molecular Orbital Method Reveals New Insight into the Chemical\
+    \ Nature of GPCR\u2013Ligand Interactions"
+  authors:
+  - Alexander Heifetz
+  - Ewa I. Chudyk
+  - Laura Gleave
+  - Matteo Aldeghi
+  - Vadim Cherezov
+  - Dmitri G. Fedorov
+  - Philip C. Biggin
+  - Mike J. Bodkin
+  publisher: Journal of Chemical Information and Modeling
+  date: '2015-12-24'
+  link: https://doi.org/f89rmt
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/C6CP02645A
+  title: The solvation structure of alprazolam
+  authors:
+  - Akshay Sridhar
+  - Andrew J. Johnston
+  - Luxmmi Varathan
+  - Sylvia E. McLain
+  - Philip C. Biggin
+  publisher: Physical Chemistry Chemical Physics
+  date: '2016-01-01'
+  link: https://doi.org/hcx5g2
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1042/BST20150250
+  title: "Using the fragment molecular orbital method to investigate agonist\u2013\
+    orexin-2 receptor interactions"
+  authors:
+  - Alexander Heifetz
+  - Matteo Aldeghi
+  - "Ewa\_I. Chudyk"
+  - "Dmitri\_G. Fedorov"
+  - "Mike\_J. Bodkin"
+  - "Philip\_C. Biggin"
+  publisher: Biochemical Society Transactions
+  date: '2016-04-11'
+  link: https://doi.org/f8rc2p
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1126/sciadv.1500723
+  title: Selective targeting of the BRG/PB1 bromodomains impairs embryonic and trophoblast
+    stem cell maintenance
+  authors:
+  - Oleg Fedorov
+  - Josefina Castex
+  - Cynthia Tallant
+  - Dafydd R. Owen
+  - Sarah Martin
+  - Matteo Aldeghi
+  - Octovia Monteiro
+  - Panagis Filippakopoulos
+  - Sarah Picaud
+  - John D. Trzupek
+  - Brian S. Gerstenberger
+  - Chas Bountra
+  - Dominica Willmann
+  - Christopher Wells
+  - Martin Philpott
+  - Catherine Rogers
+  - Philip C. Biggin
+  - Paul E. Brennan
+  - Mark E. Bunnage
+  - "Roland Sch\xFCle"
+  - "Thomas G\xFCnther"
+  - Stefan Knapp
+  - "Susanne M\xFCller"
+  publisher: Science Advances
+  date: '2015-11-06'
+  link: https://doi.org/gqfmwc
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.jmedchem.5b01394
+  title: Discovery of the First Selective, Nonpeptidic Orexin 2 Receptor Agonists
+  authors:
+  - Alexander Heifetz
+  - Mike J. Bodkin
+  - Philip C. Biggin
+  publisher: Journal of Medicinal Chemistry
+  date: '2015-09-16'
+  link: https://doi.org/hcx5g3
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pone.0116589
+  title: Exploring the Interaction of SV2A with Racetams Using Homology Modelling,
+    Molecular Dynamics and Site-Directed Mutagenesis
+  authors:
+  - Joanna Lee
+  - Veronique Daniels
+  - Zara A. Sands
+  - Florence Lebon
+  - Jiye Shi
+  - Philip C. Biggin
+  publisher: PLOS ONE
+  date: '2015-02-18'
+  link: https://doi.org/f67p2s
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/s00210-015-1111-8
+  title: "GPCR structure, function, drug discovery and crystallography: report from\
+    \ Academia-Industry International Conference (UK Royal Society) Chicheley Hall,\
+    \ 1\u20132 September 2014"
+  authors:
+  - Alexander Heifetz
+  - Gebhard F. X. Schertler
+  - Roland Seifert
+  - Christopher G. Tate
+  - Patrick M. Sexton
+  - Vsevolod V. Gurevich
+  - Daniel Fourmy
+  - Vadim Cherezov
+  - Fiona H. Marshall
+  - R. Ian Storer
+  - Isabel Moraes
+  - Irina G. Tikhonova
+  - Christofer S. Tautermann
+  - Peter Hunt
+  - Tom Ceska
+  - Simon Hodgson
+  - Mike J. Bodkin
+  - Shweta Singh
+  - Richard J. Law
+  - Philip C. Biggin
+  publisher: Naunyn-Schmiedeberg's Archives of Pharmacology
+  date: '2015-03-14'
+  link: https://doi.org/hcx5g4
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1042/BST20150125
+  title: Homology modelling of human P-glycoprotein
+  authors:
+  - Laura Domicevica
+  - "Philip\_C. Biggin"
+  publisher: Biochemical Society Transactions
+  date: '2015-10-01'
+  link: https://doi.org/f7wnjc
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-1-4939-1465-4_5
+  title: Molecular Dynamics Simulations of Membrane Proteins
+  authors:
+  - Philip C. Biggin
+  - Peter J. Bond
+  publisher: Methods in Molecular Biology
+  date: '2014-09-03'
+  link: https://doi.org/hcx5g5
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/c5cp06090g
+  title: On the atomic structure of cocaine in solution
+  authors:
+  - Andrew J. Johnston
+  - Sebastian Busch
+  - Luis Carlos Pardo
+  - Samantha K. Callear
+  - Philip C. Biggin
+  - Sylvia E. McLain
+  publisher: Physical Chemistry Chemical Physics
+  date: '2016-01-01'
+  link: https://doi.org/g5dd7k
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/c5cp03218k
+  title: 'Position and orientational preferences of drug-like compounds in lipid membranes:
+    a computational and NMR approach'
+  authors:
+  - Jerome Ma
+  - Laura Domicevica
+  - Jason R. Schnell
+  - Philip C. Biggin
+  publisher: Physical Chemistry Chemical Physics
+  date: '2015-01-01'
+  link: https://doi.org/hcx5g6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pone.0097468
+  title: Actions of Agonists, Fipronil and Ivermectin on the Predominant In Vivo Splice
+    and Edit Variant (RDLbd, I/V) of the Drosophila GABA Receptor Expressed in Xenopus
+    laevis Oocytes
+  authors:
+  - Kristin Lees
+  - Maria Musgaard
+  - Siros Suwanmanee
+  - Steven David Buckingham
+  - Philip Biggin
+  - David Sattelle
+  publisher: PLoS ONE
+  date: '2014-05-13'
+  link: https://doi.org/f575vs
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.str.2014.06.012
+  title: 'Advances in GPCR Modeling Evaluated by the GPCR Dock 2013 Assessment: Meeting
+    New Challenges'
+  authors:
+  - Irina Kufareva
+  - Vsevolod Katritch
+  - "Raymond\_C. Stevens"
+  - Ruben Abagyan
+  publisher: Structure
+  date: '2014-08-01'
+  link: https://doi.org/f6dppq
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/bi500815f
+  title: Agonist and Antagonist Binding in Human Glycine Receptors
+  authors:
+  - Rilei Yu
+  - Eliott Hurdiss
+  - Timo Greiner
+  - Remigijus Lape
+  - Lucia Sivilotti
+  - Philip C. Biggin
+  publisher: Biochemistry
+  date: '2014-09-15'
+  link: https://doi.org/f6j6f9
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1074/jbc.M114.555136
+  title: "Non-equivalent Ligand Selectivity of Agonist Sites in (\u03B14\u03B22)2\u03B1\
+    4 Nicotinic Acetylcholine Receptors"
+  authors:
+  - Simone Mazzaferro
+  - Federica Gasparri
+  - Karina New
+  - Constanza Alcaino
+  - Manuel Faundez
+  - Patricio Iturriaga Vasquez
+  - Ranjit Vijayan
+  - Philip C. Biggin
+  - Isabel Bermudez
+  publisher: Journal of Biological Chemistry
+  date: '2014-08-01'
+  link: https://doi.org/f6fdfk
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.tibs.2013.11.002
+  title: Towards understanding promiscuity in multidrug efflux pumps
+  authors:
+  - Kelvin Wong
+  - Jerome Ma
+  - Alice Rothnie
+  - Philip C. Biggin
+  - Ian D. Kerr
+  publisher: Trends in Biochemical Sciences
+  date: '2014-01-01'
+  link: https://doi.org/f5pqpr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/nsmb.2654
+  title: Defining the structural relationship between kainate-receptor deactivation
+    and desensitization
+  authors:
+  - G Brent Dawe
+  - Maria Musgaard
+  - Elizabeth D Andrews
+  - Bryan A Daniels
+  - Mark R P Aurousseau
+  - Philip C Biggin
+  - Derek Bowie
+  publisher: Nature Structural &amp; Molecular Biology
+  date: '2013-08-18'
+  link: https://doi.org/f49c6d
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.1303888110
+  title: Mass spectrometry reveals synergistic effects of nucleotides, lipids, and
+    drugs binding to a multidrug resistance efflux pump
+  authors:
+  - Julien Marcoux
+  - Sheila C. Wang
+  - Argyris Politis
+  - Eamonn Reading
+  - Jerome Ma
+  - Philip C. Biggin
+  - Min Zhou
+  - Houchao Tao
+  - Qinghai Zhang
+  - Geoffrey Chang
+  - Nina Morgner
+  - Carol V. Robinson
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2013-05-20'
+  link: https://doi.org/f44k2d
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pone.0071711
+  title: 'Mutationmapper: A Tool to Aid the Mapping of Protein Mutation Data'
+  authors:
+  - Shabana Vohra
+  - Philip C. Biggin
+  publisher: PLoS ONE
+  date: '2013-08-09'
+  link: https://doi.org/hcx5g7
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/ct4004228
+  title: 'One Size Does Not Fit All: The Limits of Structure-Based Models in Drug
+    Discovery'
+  authors:
+  - Gregory A. Ross
+  - Garrett M. Morris
+  - Philip C. Biggin
+  publisher: Journal of Chemical Theory and Computation
+  date: '2013-08-27'
+  link: https://doi.org/f5qh8q
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.plrev.2012.10.005
+  title: "Protein dynamics \u2013 a moving target"
+  authors:
+  - Philip C. Biggin
+  publisher: Physics of Life Reviews
+  date: '2013-03-01'
+  link: https://doi.org/hcx5g8
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/prot.24324
+  title: "Substrate versus inhibitor dynamics of P\u2010glycoprotein"
+  authors:
+  - Jerome Ma
+  - Philip C. Biggin
+  publisher: 'Proteins: Structure, Function, and Bioinformatics'
+  date: '2013-06-17'
+  link: https://doi.org/f47dtw
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/pro.2309
+  title: The dynamics of camphor in the cytochrome P450 CYP101D2
+  authors:
+  - Shabana Vohra
+  - Maria Musgaard
+  - Stephen G. Bell
+  - "Luet\u2010Lok Wong"
+  - Weihong Zhou
+  - Philip C. Biggin
+  publisher: Protein Science
+  date: '2013-08-12'
+  link: https://doi.org/f47xtj
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/bi401119m
+  title: Toward an Understanding of Agonist Binding to Human Orexin-1 and Orexin-2
+    Receptors with G-Protein-Coupled Receptor Modeling and Site-Directed Mutagenesis
+  authors:
+  - Alexander Heifetz
+  - Oliver Barker
+  - G. Benjamin Morris
+  - Richard J. Law
+  - Mark Slack
+  - Philip C. Biggin
+  publisher: Biochemistry
+  date: '2013-11-08'
+  link: https://doi.org/gb5f58
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1186/2050-6511-13-2
+  title: An interview with Philip Biggin, Section Editor for Computational, in silico
+    and modelling studies
+  authors:
+  - Philip C Biggin
+  publisher: BMC Pharmacology and Toxicology
+  date: '2012-08-13'
+  link: https://doi.org/gb5kzh
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/ci200289s
+  title: 'JGromacs: A Java Package for Analyzing Protein Simulations'
+  authors:
+  - "M\xE1rton M\xFCnz"
+  - Philip C. Biggin
+  publisher: Journal of Chemical Information and Modeling
+  date: '2012-01-09'
+  link: https://doi.org/fxv84q
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pone.0032036
+  title: Rapid and Accurate Prediction and Scoring of Water Molecules in Protein Binding
+    Sites
+  authors:
+  - Gregory A. Ross
+  - Garrett M. Morris
+  - Philip C. Biggin
+  publisher: PLoS ONE
+  date: '2012-03-01'
+  link: https://doi.org/gn9z2k
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/bi300136h
+  title: Study of Human Orexin-1 and -2 G-Protein-Coupled Receptors with Novel and
+    Published Antagonists by Modeling, Molecular Dynamics Simulations, and Site-Directed
+    Mutagenesis
+  authors:
+  - Alexander Heifetz
+  - G. Benjamin Morris
+  - Philip C. Biggin
+  - Oliver Barker
+  - Tara Fryatt
+  - Jonathan Bentley
+  - David Hallett
+  - Dominique Manikowski
+  - Sandeep Pal
+  - Rita Reifegerste
+  - Mark Slack
+  - Richard Law
+  publisher: Biochemistry
+  date: '2012-04-05'
+  link: https://doi.org/g8bw94
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pcbi.1002749
+  title: The Role of Flexibility and Conformational Selection in the Binding Promiscuity
+    of PDZ Domains
+  authors:
+  - "M\xE1rton M\xFCnz"
+  - Jotun Hein
+  - Philip C. Biggin
+  publisher: PLoS Computational Biology
+  date: '2012-11-01'
+  link: https://doi.org/f4g4mf
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1074/jbc.M111.262014
+  title: "Additional Acetylcholine (ACh) Binding Site at \u03B14/\u03B14 Interface\
+    \ of (\u03B14\u03B22)2\u03B14 Nicotinic Receptor Influences Agonist Sensitivity"
+  authors:
+  - Simone Mazzaferro
+  - "Na\xEFl Benallegue"
+  - Anna Carbone
+  - Federica Gasparri
+  - Ranjit Vijayan
+  - Philip C. Biggin
+  - Mirko Moroni
+  - Isabel Bermudez
+  publisher: Journal of Biological Chemistry
+  date: '2011-09-01'
+  link: https://doi.org/ffb7p3
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1523/JNEUROSCI.1985-11.2011
+  title: Chloride Ions in the Pore of Glycine and GABA Channels Shape the Time Course
+    and Voltage Dependence of Agonist Currents
+  authors:
+  - Mirko Moroni
+  - Istvan Biro
+  - Michele Giugliano
+  - Ranjit Vijayan
+  - Philip C. Biggin
+  - Marco Beato
+  - Lucia G. Sivilotti
+  publisher: The Journal of Neuroscience
+  date: '2011-10-05'
+  link: https://doi.org/bwsgxv
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/jp200776t
+  title: "Quantifying Water-Mediated Protein\u2013Ligand Interactions in a Glutamate\
+    \ Receptor: A DFT Study"
+  authors:
+  - Michelle A. Sahai
+  - Philip C. Biggin
+  publisher: The Journal of Physical Chemistry B
+  date: '2011-05-05'
+  link: https://doi.org/dtf7v4
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3109/09687688.2011.581253
+  title: The influence of different lipid environments on the structure and function
+    of the hepatitis C virus p7 ion channel protein
+  authors:
+  - Thomas Whitfield
+  - Andrew J. Miles
+  - Johanna C. Scheinost
+  - John Offer
+  - Paul Wentworth Jr
+  - Raymond A. Dwek
+  - B. A. Wallace
+  - Philip C. Biggin
+  - Nicole Zitzmann
+  publisher: Molecular Membrane Biology
+  date: '2011-05-23'
+  link: https://doi.org/bmdnxr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1039/c004336b
+  title: A comparative analysis of the role of water in the binding pockets of ionotropic
+    glutamate receptors
+  authors:
+  - Ranjit Vijayan
+  - Michelle A. Sahai
+  - Thomas Czajkowski
+  - Philip C. Biggin
+  publisher: Physical Chemistry Chemical Physics
+  date: '2010-01-01'
+  link: https://doi.org/b7wpqv
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/database/baq033
+  title: 'Bookshelf: a simple curation system for the storage of biomolecular simulation
+    data'
+  authors:
+  - S. Vohra
+  - B. A. Hall
+  - D. A. Holdbrook
+  - S. Khalid
+  - P. C. Biggin
+  publisher: Database
+  date: '2010-12-17'
+  link: https://doi.org/fv892r
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/bi1001807
+  title: Conformational Preferences of a 14-Residue Fibrillogenic Peptide from Acetylcholinesterase
+  authors:
+  - Ranjit Vijayan
+  - Philip C. Biggin
+  publisher: Biochemistry
+  date: '2010-04-08'
+  link: https://doi.org/fq58mj
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1186/1471-2105-11-188
+  title: 'Dynamics based alignment of proteins: an alternative approach to quantify
+    dynamic similarity'
+  authors:
+  - "M\xE1rton M\xFCnz"
+  - "Rune Lyngs\xF8"
+  - Jotun Hein
+  - Philip C Biggin
+  publisher: BMC Bioinformatics
+  date: '2010-04-14'
+  link: https://doi.org/gb8t58
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1124/mol.110.065490
+  title: "Molecular Determinants for Competitive Inhibition of \u03B14\u03B22 Nicotinic\
+    \ Acetylcholine Receptors"
+  authors:
+  - "Patricio Iturriaga-V\xE1squez"
+  - Annalisa Carbone
+  - "Olimpo Garc\xEDa-Beltr\xE1n"
+  - Phil D. Livingstone
+  - Philip C. Biggin
+  - Bruce K. Cassels
+  - Susan Wonnacott
+  - Gerald Zapata-Torres
+  - Isabel Bermudez
+  publisher: Molecular Pharmacology
+  date: '2010-09-01'
+  link: https://doi.org/bhj3sq
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.bpj.2008.10.004
+  title: Determination of Pore-Lining Residues in the Hepatitis C Virus p7 Protein
+  authors:
+  - Chee Foong Chew
+  - Ranjit Vijayan
+  - Jason Chang
+  - Nicole Zitzmann
+  - Philip C. Biggin
+  publisher: Biophysical Journal
+  date: '2009-01-01'
+  link: https://doi.org/bpfd3t
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.bpj.2008.11.039
+  title: Selectivity and Cooperativity of Modulatory Ions in a Neurotransmitter Receptor
+  authors:
+  - Ranjit Vijayan
+  - Andrew J.R. Plested
+  - Mark L. Mayer
+  - Philip C. Biggin
+  publisher: Biophysical Journal
+  date: '2009-03-01'
+  link: https://doi.org/fs7645
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.0905966106
+  title: The 3-dimensional structure of a hepatitis C virus p7 ion channel by electron
+    microscopy
+  authors:
+  - Philipp Luik
+  - Chee Chew
+  - Jussi Aittoniemi
+  - Jason Chang
+  - Paul Wentworth
+  - Raymond A. Dwek
+  - Philip C. Biggin
+  - "Catherine V\xE9nien-Bryan"
+  - Nicole Zitzmann
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2009-08-04'
+  link: https://doi.org/bgjpn3
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1124/mol.107.041590
+  title: "A Role for Leu118 of Loop E in Agonist Binding to the \u03B17 Nicotinic\
+    \ Acetylcholine Receptor"
+  authors:
+  - Shiva Amiri
+  - Masaru Shimomura
+  - Ranjit Vijayan
+  - Hisashi Nishiwaki
+  - Miki Akamatsu
+  - Kazuhiko Matsuda
+  - Andrew K. Jones
+  - Mark S.P. Sansom
+  - Philip C. Biggin
+  - David B. Sattelle
+  publisher: Molecular Pharmacology
+  date: '2008-06-01'
+  link: https://doi.org/fn6cth
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1529/biophysj.108.140087
+  title: 'A Steroid in a Lipid Bilayer: Localization, Orientation, and Energetics'
+  authors:
+  - Ranjit Vijayan
+  - Philip C. Biggin
+  publisher: Biophysical Journal
+  date: '2008-10-01'
+  link: https://doi.org/bsmx5m
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1529/biophysj.108.139477
+  title: Distribution and Dynamics of Adamantanes in a Lipid Bilayer
+  authors:
+  - Chee Foong Chew
+  - Andrew Guy
+  - Philip C. Biggin
+  publisher: Biophysical Journal
+  date: '2008-12-01'
+  link: https://doi.org/b4xpht
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.neuron.2008.04.001
+  title: Molecular Basis of Kainate Receptor Modulation by Sodium
+  authors:
+  - Andrew J.R. Plested
+  - Ranjit Vijayan
+  - Philip C. Biggin
+  - Mark L. Mayer
+  publisher: Neuron
+  date: '2008-06-01'
+  link: https://doi.org/bb8pbt
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-1-59745-177-2_8
+  title: Molecular Dynamics Simulations of Membrane Proteins
+  authors:
+  - Philip C. Biggin
+  - Peter J. Bond
+  publisher: Methods in Molecular Biology
+  date: '2008-01-01'
+  link: https://doi.org/df9b3d
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1523/JNEUROSCI.1228-08.2008
+  title: "Non-Agonist-Binding Subunit Interfaces Confer Distinct Functional Signatures\
+    \ to the Alternate Stoichiometries of the \_4\_2 Nicotinic Receptor: An \_4-\_\
+    4 Interface Is Required for Zn2+ Potentiation"
+  authors:
+  - M. Moroni
+  - R. Vijayan
+  - A. Carbone
+  - R. Zwart
+  - P. C. Biggin
+  - I. Bermudez
+  publisher: Journal of Neuroscience
+  date: '2008-07-02'
+  link: https://doi.org/dtjvkn
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/prot.21941
+  title: "Rigid body essential X\u2010ray crystallography: Distinguishing the bend\
+    \ and twist of glutamate receptor ligand binding domains"
+  authors:
+  - Esben J. Bjerrum
+  - Philip C. Biggin
+  publisher: 'Proteins: Structure, Function, and Bioinformatics'
+  date: '2008-01-23'
+  link: https://doi.org/bndh5g
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/ja071797y
+  title: Characterization of Protein Conformational States by Normal-Mode Frequencies
+  authors:
+  - Benjamin A. Hall
+  - Samantha L. Kaye
+  - Andy Pang
+  - Rafael Perera
+  - Philip C. Biggin
+  publisher: Journal of the American Chemical Society
+  date: '2007-08-23'
+  link: https://doi.org/cjbvfc
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/bi061462d
+  title: In Silico Mutation of Cysteine Residues in the Ligand-Binding Domain of an<i>N</i>-Methyl-<scp>d</scp>-aspartate
+    Receptor
+  authors:
+  - Samantha L. Kaye
+  - Mark S. P. Sansom
+  - Philip C. Biggin
+  publisher: Biochemistry
+  date: '2007-02-01'
+  link: https://doi.org/ch73cj
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/protein/gzm029
+  title: 'Molecular dynamics studies of AChBP with nicotine and carbamylcholine: the
+    role of water in the binding pocket'
+  authors:
+  - S. Amiri
+  - M. S.P. Sansom
+  - P. C. Biggin
+  publisher: Protein Engineering Design and Selection
+  date: '2007-03-01'
+  link: https://doi.org/b3p8mp
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1124/mol.105.016691
+  title: 'Binding Site Flexibility: Molecular Simulation of Partial and Full Agonists
+    within a Glutamate Receptor'
+  authors:
+  - Yalini Arinaminpathy
+  - Mark S.P. Sansom
+  - Philip C. Biggin
+  publisher: Molecular Pharmacology
+  date: '2006-01-01'
+  link: https://doi.org/cvv3s4
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1074/jbc.M512728200
+  title: Molecular Dynamics Simulations of the Ligand-binding Domain of an N-Methyl-d-aspartate
+    Receptor
+  authors:
+  - Samantha L. Kaye
+  - Mark S.P. Sansom
+  - Philip C. Biggin
+  publisher: Journal of Biological Chemistry
+  date: '2006-05-01'
+  link: https://doi.org/dhxbr6
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1186/1471-2202-6-2
+  title: "A7DB: a relational database for mutational, physiological and pharmacological\
+    \ data related to the \u03B17 nicotinic acetylcholine receptor"
+  authors:
+  - Steven D Buckingham
+  - Luanda Pym
+  - Andrew K Jones
+  - Laurence Brown
+  - Mark SP Sansom
+  - David B Sattelle
+  - Philip C Biggin
+  publisher: BMC Neuroscience
+  date: '2005-01-20'
+  link: https://doi.org/fg5hgr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/prot.20672
+  title: "Comparative molecular dynamics\u2014Similar folds and similar motions?"
+  authors:
+  - Andrew Pang
+  - Yalini Arinaminpathy
+  - Mark S. P. Sansom
+  - Philip C. Biggin
+  publisher: 'Proteins: Structure, Function, and Bioinformatics'
+  date: '2005-11-17'
+  link: https://doi.org/bmg78c
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/bies.20207
+  title: Edit, cut and paste in the nicotinic acetylcholine receptor gene family ofDrosophila
+    melanogaster
+  authors:
+  - D.B. Sattelle
+  - A.K. Jones
+  - B.M. Sattelle
+  - K. Matsuda
+  - R. Reenan
+  - P.C. Biggin
+  publisher: BioEssays
+  date: '2005-01-01'
+  link: https://doi.org/cv4rwz
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1124/mol.105.015313
+  title: 'Insect GABA Receptors: Splicing, Editing, and Targeting by Antiparasitics
+    and Insecticides'
+  authors:
+  - Steven David Buckingham
+  - Philip Charles Biggin
+  - Benedict Mark Sattelle
+  - Laurence Andrew Brown
+  - David Barry Sattelle
+  publisher: Molecular Pharmacology
+  date: '2005-10-01'
+  link: https://doi.org/bk47gz
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1080/09687860500063340
+  title: "The \u03B17 nicotinic acetylcholine receptor: Molecular modelling, electrostatics,\
+    \ and energetics"
+  authors:
+  - Shiva Amiri
+  - Kaihsu Tai
+  - Oliver Beckstein
+  - Philip C. Biggin
+  - Mark S. P. Sansom
+  publisher: Molecular Membrane Biology
+  date: '2005-01-01'
+  link: https://doi.org/ct6svx
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0014-5793(03)01036-6
+  title: 'A prokaryotic glutamate receptor: homology modelling and molecular dynamics
+    simulations of GluR0'
+  authors:
+  - Yalini Arinaminpathy
+  - Philip C. Biggin
+  - Indira H. Shrivastava
+  - Mark S.P. Sansom
+  publisher: FEBS Letters
+  date: '2003-09-25'
+  link: https://doi.org/bvx3p9
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/bi027337t
+  title: "Extending the Structure of an ABC Transporter to Atomic Resolution:\u2009\
+    \ Modeling and Simulation Studies of MsbA"
+  authors:
+  - Jeff D. Campbell
+  - Philip C. Biggin
+  - Marc Baaden
+  - Mark S. P. Sansom
+  publisher: Biochemistry
+  date: '2003-03-13'
+  link: https://doi.org/c6t993
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0014-5793(03)00866-4
+  title: 'Interdomain dynamics and ligand binding: molecular dynamics simulations
+    of glutamine binding protein'
+  authors:
+  - Andrew Pang
+  - Yalini Arinaminpathy
+  - Mark S.P. Sansom
+  - Philip C. Biggin
+  publisher: FEBS Letters
+  date: '2003-08-09'
+  link: https://doi.org/cb487m
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0014-5793(03)01151-7
+  title: 'Ion channel gating: insights via molecular simulations'
+  authors:
+  - Oliver Beckstein
+  - Philip C Biggin
+  - Peter Bond
+  - Joanne N Bright
+  - Carmen Domene
+  - Alessandro Grottesi
+  - John Holyoake
+  - Mark S.P Sansom
+  publisher: FEBS Letters
+  date: '2003-10-15'
+  link: https://doi.org/bvg58x
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0960-9822(03)00119-2
+  title: 'Mechanosensitive Channels: Stress Relief'
+  authors:
+  - Philip C Biggin
+  - Mark S.P Sansom
+  publisher: Current Biology
+  date: '2003-03-01'
+  link: https://doi.org/dcdm8p
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0960-9822(02)01138-7
+  title: 'Glutamate Receptors: Desensitizing Dimers'
+  authors:
+  - Philip C Biggin
+  publisher: Current Biology
+  date: '2002-09-01'
+  link: https://doi.org/b7cxm5
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0006-3495(02)75197-7
+  title: 'K+ versus Na+ Ions in a K Channel Selectivity Filter: A Simulation Study'
+  authors:
+  - Indira H. Shrivastava
+  - D. Peter Tieleman
+  - Philip C. Biggin
+  - Mark S.P. Sansom
+  publisher: Biophysical Journal
+  date: '2002-08-01'
+  link: https://doi.org/bv586k
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0006-3495(02)75430-1
+  title: Molecular Dynamics Simulations of the Ligand-Binding Domain of the Ionotropic
+    Glutamate Receptor GluR2
+  authors:
+  - Yalini Arinaminpathy
+  - Mark S.P. Sansom
+  - Philip C. Biggin
+  publisher: Biophysical Journal
+  date: '2002-02-01'
+  link: https://doi.org/cjhzxr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0006-3495(02)73951-9
+  title: Open-State Models of a Potassium Channel
+  authors:
+  - Philip C. Biggin
+  - Mark S.P. Sansom
+  publisher: Biophysical Journal
+  date: '2002-10-01'
+  link: https://doi.org/bnkf9s
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0005-2736(02)00576-X
+  title: 'Potassium channels: structures, models, simulations'
+  authors:
+  - Mark S.P. Sansom
+  - Indira H. Shrivastava
+  - Joanne N. Bright
+  - John Tate
+  - Charlotte E. Capener
+  - Philip C. Biggin
+  publisher: Biochimica et Biophysica Acta (BBA) - Biomembranes
+  date: '2002-10-01'
+  link: https://doi.org/bfhfk9
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- title: Water in ion channels and pores - Simulation studies
+  publisher: Novartis Foundation Symposium
+  date: '2022-05-27'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-0036355082&partnerID=MN8TOARS
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/jp012233y
+  title: A Hydrophobic Gating Mechanism for Nanopores
+  authors:
+  - Oliver Beckstein
+  - Philip C. Biggin
+  - Mark S. P. Sansom
+  publisher: The Journal of Physical Chemistry B
+  date: '2001-12-01'
+  link: https://doi.org/b2qk9j
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/35102651
+  title: Water at the nanoscale
+  authors:
+  - Mark S. P. Sansom
+  - Philip C. Biggin
+  publisher: Nature
+  date: '2001-11-01'
+  link: https://doi.org/ddrscq
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0960-9822(01)00195-6
+  title: 'Channel gating: Twist to open'
+  authors:
+  - Philip C Biggin
+  - Mark S.P Sansom
+  publisher: Current Biology
+  date: '2001-05-01'
+  link: https://doi.org/bb52vr
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0005-2736(00)00345-X
+  title: Potassium and sodium ions in a potassium channel studied by molecular dynamics
+    simulations
+  authors:
+  - P.C. Biggin
+  - G.R. Smith
+  - I. Shrivastava
+  - S. Choe
+  - M.S.P. Sansom
+  publisher: Biochimica et Biophysica Acta (BBA) - Biomembranes
+  date: '2001-02-01'
+  link: https://doi.org/fhswc3
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- title: Simulation approaches to ion channel structure-function relationships
+  publisher: Quarterly Reviews of Biophysics
+  date: '2022-05-27'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-0035705881&partnerID=MN8TOARS
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- title: Water at the nanoscale.
+  publisher: Nature
+  date: '2022-05-27'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-0035829804&partnerID=MN8TOARS
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0959-440X(00)00114-7
+  title: 'Potassium channel structure: domain by domain'
+  authors:
+  - Phil C Biggin
+  - Tarmo Roosild
+  - Senyon Choe
+  publisher: Current Opinion in Structural Biology
+  date: '2000-08-01'
+  link: https://doi.org/b9462n
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- title: 'Functional, structural and molecular dynamics correlates of voltage sensors:
+    implications for gating mechanisms'
+  publisher: Ferroelectrics
+  date: '2022-05-27'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-0032592599&partnerID=MN8TOARS
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0301-4622(98)00233-6
+  title: "Interactions of \u03B1-helices with lipid bilayers: a review of simulation\
+    \ studies"
+  authors:
+  - Phil C Biggin
+  - Mark S.P Sansom
+  publisher: Biophysical Chemistry
+  date: '1999-02-01'
+  link: https://doi.org/cw4rgv
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0005-2736(99)00206-0
+  title: Simulation studies of the interaction of antimicrobial peptides and lipid
+    bilayers
+  authors:
+  - Paolo La Rocca
+  - Phil C. Biggin
+  - D.Peter Tieleman
+  - Mark S.P. Sansom
+  publisher: Biochimica et Biophysica Acta (BBA) - Biomembranes
+  date: '1999-12-01'
+  link: https://doi.org/fnkxvn
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0005-2736(96)00262-3
+  title: "Alamethicin channels \u2013 modelling via restrained molecular dynamics\
+    \ simulations"
+  authors:
+  - J Breed
+  - P.C Biggin
+  - I.D Kerr
+  - O.S Smart
+  - M.S.P Sansom
+  publisher: Biochimica et Biophysica Acta (BBA) - Biomembranes
+  date: '1997-04-01'
+  link: https://doi.org/b3vhqq
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0006-3495(97)78109-8
+  title: 'Intrinsic rectification of ion flux in alamethicin channels: studies with
+    an alamethicin dimer'
+  authors:
+  - G.A. Woolley
+  - P.C. Biggin
+  - A. Schultz
+  - L. Lien
+  - D.C. Jaikaran
+  - J. Breed
+  - K. Crowhurst
+  - M.S. Sansom
+  publisher: Biophysical Journal
+  date: '1997-08-01'
+  link: https://doi.org/chmb4j
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0006-3495(97)78701-0
+  title: Simulation Studies of Alamethicin-Bilayer Interactions
+  authors:
+  - P.C. Biggin
+  - J. Breed
+  - H.S. Son
+  - M.S. P. Sansom
+  publisher: Biophysical Journal
+  date: '1997-02-01'
+  link: https://doi.org/bb6h64
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/bi9716130
+  title: "Structure\u2212Function Relationships in Helix-Bundle Channels Probed via\
+    \ Total Chemical Synthesis of Alamethicin Dimers:\u2009 Effects of a Gln<sup>7</sup>\
+    \ to Asn<sup>7</sup> Mutation"
+  authors:
+  - Dominic C. J. Jaikaran
+  - Philip C. Biggin
+  - Holger Wenschuh
+  - Mark S. P. Sansom
+  - G. Andrew Woolley
+  publisher: Biochemistry
+  date: '1997-11-01'
+  link: https://doi.org/bndbfx
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0006-3495(97)78269-9
+  title: The dielectric properties of water within model transbilayer pores
+  authors:
+  - M.S. Sansom
+  - G.R. Smith
+  - C. Adcock
+  - P.C. Biggin
+  publisher: Biophysical Journal
+  date: '1997-11-01'
+  link: https://doi.org/b942nk
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1042/bst024137s
+  title: "Simulation of Voltage-dependent Insertion of \u03B1-Helical Peptides into\
+    \ Lipid Bilayers"
+  authors:
+  - Phil C. Biggin
+  - Mark S. P. Sansom
+  publisher: Biochemical Society Transactions
+  date: '1996-02-01'
+  link: https://doi.org/hcx5g9
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- title: Simulation of Voltage-dependent Insertion of a-Helical Peptides into l.ipid
+    Bilayers
+  publisher: Biochemical Society Transactions
+  date: '2022-05-27'
+  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-0030058956&partnerID=MN8TOARS
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/0301-4622(96)00015-4
+  title: "Simulation of voltage-dependent interactions of \u03B1-helical peptides\
+    \ with lipid bilayers"
+  authors:
+  - P.C. Biggin
+  - M.S.P. Sansom
+  publisher: Biophysical Chemistry
+  date: '1996-06-01'
+  link: https://doi.org/fp57hc
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1006/jmbi.1996.0293
+  title: Structure and Orientation of the Mammalian Antibacterial Peptide Cecropin
+    P1 within Phospholipid Membranes
+  authors:
+  - Ehud Gazit
+  - Israel R. Miller
+  - Phil C. Biggin
+  - Mark S.P. Sansom
+  - Yechiel Shai
+  publisher: Journal of Molecular Biology
+  date: '1996-05-01'
+  link: https://doi.org/c2pt92
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3389/fbinf.2022.885983
+  title: 'Scoring Functions for Protein-Ligand Binding Affinity Prediction Using Structure-based
+    Deep Learning: A Review'
+  authors:
+  - Rocco Meli
+  - Garrett M. Morris
+  - Philip C. Biggin
+  publisher: Frontiers in Bioinformatics
+  date: '2022-06-17'
+  link: https://doi.org/gqcvz2
+  orcid: 0000-0001-5100-8836
+  plugin: orcid.py
+  file: orcid.yaml
