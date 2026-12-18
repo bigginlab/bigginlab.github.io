@@ -1,43 +1,47 @@
 [data-dark=false] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
+  --primary: #002147;
+  --secondary: #872b6c;
+  --text: #212529;
   --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
-  --gray: #808080;
-  --dark-gray: #404040;
-  --overlay: #00000020;
+  --background-alt: #ffffff;
+  --light-gray: #dee2e6;
+  --gray: #6c757d;
+  --dark-gray: #495057;
+  --overlay: #00000014;
 }
 
 [data-dark=true] {
-  --primary: #0795d9;
-  --secondary: #075985;
+  --primary: #9fc7ec;
+  --secondary: #872b6c;
   --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
-  --light-gray: #404040;
-  --gray: #808080;
-  --dark-gray: #b0b0b0;
+  --background: #002147;
+  --background-alt: #002147;
+  --light-gray: #3a5276;
+  --gray: #b9c4d3;
+  --dark-gray: #dfe5ee;
   --overlay: #ffffff10;
 }
 
 :root {
-  --title: "Barlow", sans-serif;
-  --heading: "Barlow", sans-serif;
-  --body: "Barlow", sans-serif;
-  --code: "Roboto Mono", monospace;
+  --navy: #002147;
+  --navy-dark: #00122a;
+  --plum: #872b6c;
+  --footer-link: #69b3e7;
+  --title: Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif;
+  --heading: Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif;
+  --body: Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif;
+  --code: Consolas, Menlo, "Liberation Mono", monospace;
   --large: 1.2rem;
   --xl: 1.4rem;
   --xxl: 1.6rem;
-  --thin: 200;
+  --thin: 400;
   --regular: 400;
-  --semi-bold: 500;
-  --bold: 600;
-  --spacing: 2;
-  --compact: 1.5;
-  --rounded: 3px;
-  --shadow: 0 0 10px 0 var(--overlay);
+  --semi-bold: 700;
+  --bold: 700;
+  --spacing: 1.7;
+  --compact: 1.4;
+  --rounded: 8px;
+  --shadow: none;
   --transition: 0.2s ease;
 }
 
