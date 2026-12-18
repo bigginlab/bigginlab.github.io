@@ -1,0 +1,11 @@
+# add individual papers here to give them an image, description, buttons or tags,
+# or to include papers missing from ORCID. Example:
+#
+# - id: doi:10.1186/s13321-020-00455-2
+#   description: Symmetry-corrected RMSD calculations in Python.
+#   image: images/research/spyrmsd.png
+#   buttons:
+#     - type: source
+#       link: https://github.com/RMeli/spyrmsd
+#   tags:
+#     - software

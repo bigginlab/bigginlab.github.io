@@ -1,0 +1,49 @@
+# Each entry becomes a card on the Software page.
+# group: featured -> shown under "Web services"; no group -> shown under "Software".
+# Add an image (e.g. images/research/waterdock.png) and a repo (owner/name) where you have them.
+# TODO: write a one-line description for each tool.
+
+- title: Poreanalyser
+  group: featured
+  image: images/fallback.svg
+  link: https://poreanalyser.bioch.ox.ac.uk/
+  description: Web service for analysing pore dimensions of channel structures. # TODO check wording
+  tags:
+    - web service
+
+- title: Noise Estimator
+  group: featured
+  image: images/fallback.svg
+  link: https://noiseestimator.bioch.ox.ac.uk/
+  description: TODO, add a short description.
+  tags:
+    - web service
+
+- title: mutationmapper
+  group: featured
+  image: images/fallback.svg
+  link: http://mutationmapper.bioch.ox.ac.uk/
+  description: TODO, add a short description.
+  tags:
+    - web service
+
+- title: WaterDock
+  image: images/fallback.svg
+  link: https://www.bioch.ox.ac.uk/bigginlab/software-and-services/waterdock
+  description: Predicts the location of water molecules in protein binding sites.
+  tags:
+    - software
+
+- title: Bookshelf
+  image: images/fallback.svg
+  link: http://sbcb.bioch.ox.ac.uk/bookshelf/
+  description: TODO, add a short description.
+  tags:
+    - software
+
+- title: JGromacs
+  image: images/fallback.svg
+  link: http://sbcb.bioch.ox.ac.uk/jgromacs/
+  description: Java library for analysing GROMACS molecular dynamics trajectories.
+  tags:
+    - software
