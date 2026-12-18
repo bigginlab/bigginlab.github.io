@@ -1,0 +1,81 @@
+{% comment %}
+  Image/video carousel, styled like the original Oxford page:
+  one slide at a time, then a bordered bar with Previous / page numbers / Next.
+  Slides come from _data/carousel.yaml.
+{% endcomment %}
+
+{% assign slides = site.data.carousel %}
+
+<div class="bl-carousel" data-carousel>
+  <div class="bl-carousel-stage">
+    {% for slide in slides %}
+      <figure class="bl-slide" {% unless forloop.first %}hidden{% endunless %}>
+        {% if slide.video %}
+          <video
+            src="{{ slide.video | relative_url | uri_escape }}"
+            muted loop playsinline preload="metadata"
+            aria-label="{{ slide.alt | xml_escape }}"
+          ></video>
+        {% else %}
+          <img
+            src="{{ slide.image | relative_url | uri_escape }}"
+            alt="{{ slide.alt | xml_escape }}"
+            {% unless forloop.first %}loading="lazy"{% endunless %}
+          >
+        {% endif %}
+        {% if slide.caption %}
+          <figcaption>{{ slide.caption }}</figcaption>
+        {% endif %}
+      </figure>
+    {% endfor %}
+  </div>
+
+  {% if slides.size > 1 %}
+    <nav class="bl-pager" aria-label="Slides">
+      <button type="button" class="bl-pager-prev" data-prev>Previous</button>
+      <ol class="bl-pager-pages">
+        {% for slide in slides %}
+          <li>
+            <button
+              type="button"
+              data-goto="{{ forloop.index0 }}"
+              aria-label="Slide {{ forloop.index }}"
+              {% if forloop.first %}aria-current="true"{% endif %}
+            >{{ forloop.index }}</button>
+          </li>
+        {% endfor %}
+      </ol>
+      <button type="button" class="bl-pager-next" data-next>Next</button>
+    </nav>
+  {% endif %}
+</div>
+
+<script>
+  (function () {
+    const root = document.currentScript.previousElementSibling;
+    const slides = [...root.querySelectorAll(".bl-slide")];
+    const pages = [...root.querySelectorAll("[data-goto]")];
+    const prev = root.querySelector("[data-prev]");
+    const next = root.querySelector("[data-next]");
+    let current = 0;
+
+    function show(i) {
+      current = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach((s, n) => {
+        s.hidden = n !== current;
+        const v = s.querySelector("video");
+        if (v) n === current ? v.play().catch(() => {}) : v.pause();
+      });
+      pages.forEach((p, n) =>
+        n === current ? p.setAttribute("aria-current", "true") : p.removeAttribute("aria-current")
+      );
+      if (prev) prev.disabled = current === 0;
+      if (next) next.disabled = current === slides.length - 1;
+    }
+
+    pages.forEach((p) => p.addEventListener("click", () => show(+p.dataset.goto)));
+    if (prev) prev.addEventListener("click", () => show(current - 1));
+    if (next) next.addEventListener("click", () => show(current + 1));
+    show(0);
+  })();
+</script>
