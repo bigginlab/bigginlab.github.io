@@ -7,9 +7,9 @@ $page: 1000px;
 $gutter: max(40px, calc((100% - #{$page}) / 2));
 
 .bl-footer {
-  background: var(--navy-dark);
+  background: var(--navy);
   color: #ffffff;
-  padding: 80px $gutter;
+  padding: 50px $gutter;
 }
 
 .bl-footer-inner {
