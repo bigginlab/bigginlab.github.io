@@ -139,6 +139,10 @@
   
 
   
+    <link href="/_styles/carousel.css" rel="stylesheet">
+  
+
+  
     <link href="/_styles/checkbox.css" rel="stylesheet">
   
 
@@ -340,6 +344,8 @@
 
   
 
+  
+
 
 <!-- include all css in styles folder -->
 
@@ -481,110 +487,115 @@
   <section class="background" data-size="page">
     <h1 id="welcome">Welcome</h1>
 
-<p><img class="bl-banner" src="/images/lab/group-photo.jpg" alt="The Biggin Lab group"></p>
+<div class="bl-carousel" data-carousel="">
+  <div class="bl-carousel-stage">
+    
+      <figure class="bl-slide">
+        
+          <img src="/images/lab/group-photo.jpg" alt="The Biggin Lab group">
+        
+        
+      </figure>
+    
+      <figure class="bl-slide" hidden="">
+        
+          <img src="/images/people/group-photo-2025-1.jpg" alt="The Biggin Lab group, 2025" loading="lazy">
+        
+        
+      </figure>
+    
+      <figure class="bl-slide" hidden="">
+        
+          <img src="/images/people/group-photo-2025-2.jpg" alt="The Biggin Lab group, 2025" loading="lazy">
+        
+        
+      </figure>
+    
+      <figure class="bl-slide" hidden="">
+        
+          <video src="/images/people/glycine-open-state-16-9.mp4" muted="" loop="" playsinline="" preload="metadata" aria-label="Simulation of the glycine receptor in its open state"></video>
+        
+        
+          <figcaption>Glycine receptor, open state</figcaption>
+        
+      </figure>
+    
+      <figure class="bl-slide" hidden="">
+        
+          <video src="/images/people/glycine-collapsed-state-16-9.mp4" muted="" loop="" playsinline="" preload="metadata" aria-label="Simulation of the glycine receptor in its collapsed state"></video>
+        
+        
+          <figcaption>Glycine receptor, collapsed state</figcaption>
+        
+      </figure>
+    
+  </div>
+
+  
+    <nav class="bl-pager" aria-label="Slides">
+      <button type="button" class="bl-pager-prev" data-prev="">Previous</button>
+      <ol class="bl-pager-pages">
+        
+          <li>
+            <button type="button" data-goto="0" aria-label="Slide 1" aria-current="true">1</button>
+          </li>
+        
+          <li>
+            <button type="button" data-goto="1" aria-label="Slide 2">2</button>
+          </li>
+        
+          <li>
+            <button type="button" data-goto="2" aria-label="Slide 3">3</button>
+          </li>
+        
+          <li>
+            <button type="button" data-goto="3" aria-label="Slide 4">4</button>
+          </li>
+        
+          <li>
+            <button type="button" data-goto="4" aria-label="Slide 5">5</button>
+          </li>
+        
+      </ol>
+      <button type="button" class="bl-pager-next" data-next="">Next</button>
+    </nav>
+  
+</div>
+
+<script>
+  (function () {
+    const root = document.currentScript.previousElementSibling;
+    const slides = [...root.querySelectorAll(".bl-slide")];
+    const pages = [...root.querySelectorAll("[data-goto]")];
+    const prev = root.querySelector("[data-prev]");
+    const next = root.querySelector("[data-next]");
+    let current = 0;
+
+    function show(i) {
+      current = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach((s, n) => {
+        s.hidden = n !== current;
+        const v = s.querySelector("video");
+        if (v) n === current ? v.play().catch(() => {}) : v.pause();
+      });
+      pages.forEach((p, n) =>
+        n === current ? p.setAttribute("aria-current", "true") : p.removeAttribute("aria-current")
+      );
+      if (prev) prev.disabled = current === 0;
+      if (next) next.disabled = current === slides.length - 1;
+    }
+
+    pages.forEach((p) => p.addEventListener("click", () => show(+p.dataset.goto)));
+    if (prev) prev.addEventListener("click", () => show(current - 1));
+    if (next) next.addEventListener("click", () => show(current + 1));
+    show(0);
+  })();
+</script>
 
 <p>We are a computational biochemistry group in the <a href="https://www.bioch.ox.ac.uk/">Department of Biochemistry, University of Oxford</a>.
 We use molecular simulation, docking and free-energy methods to understand how proteins move and how small molecules bind to them.</p>
 
-<!-- TODO: add the current group photo as images/lab/group-photo.jpg (wide, roughly 10:3). For the rotating glutamate logo in the header, add images/logo.gif -->
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<div class="feature">
-  <a href="/research" class="feature-image" aria-label="Research">
-    <img src="/images/research/feature-research.jpg" loading="lazy" alt="Research" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">Research</p>
-    
-    
-<p>Synaptic receptors, transporters, and computational methods for drug design.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="/research" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
-      
-        <span>Our research</span>
-      
-    </a>
-  </div>
-
-
-  </div>
-</div>
-
-<div class="feature" data-flip="">
-  <a href="/software" class="feature-image" aria-label="Software">
-    <img src="/images/research/feature-software.jpg" loading="lazy" alt="Software" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">Software</p>
-    
-    
-<p>WaterDock, Poreanalyser, Noise Estimator, mutationmapper and more.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="/software" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
-      
-        <span>Software and services</span>
-      
-    </a>
-  </div>
-
-
-  </div>
-</div>
-
-<div class="feature">
-  <a href="/people" class="feature-image" aria-label="People">
-    <img src="/images/lab/group-photo.jpg" loading="lazy" alt="People" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">People</p>
-    
-    
-<p>Meet the people in the lab, and find out how to join us.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="/people" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
-      
-        <span>Meet the team</span>
-      
-    </a>
-  </div>
-
-
-  </div>
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<h2 id="latest-news">Latest news</h2>
+<!-- Carousel slides are listed in _data/carousel.yaml -->
   </section>
 
 
