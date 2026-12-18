@@ -1,7 +1,7 @@
 .bl-footer {
-  background: var(--navy-dark);
+  background: var(--navy);
   color: #ffffff;
-  padding: 80px max(40px, (100% - 1000px) / 2);
+  padding: 50px max(40px, (100% - 1000px) / 2);
 }
 
 .bl-footer-inner {
