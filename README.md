@@ -1,3 +1,5 @@
+Visit **[bigginlab.github.io](https://bigginlab.github.io)** 🚀
+
 # Biggin Lab website
 
 The Biggin Lab website (Computational Biochemistry, University of Oxford), built with the [Lab Website Template](https://github.com/greenelab/lab-website-template) and hosted on GitHub Pages.
