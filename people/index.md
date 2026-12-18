@@ -7,21 +7,12 @@ redirect_from:
   - /team
 ---
 
-# {% include icon.html icon="fa-solid fa-users" %}People
+# Biggin Lab Members
 
-{% include section.html %}
-
+<div class="people-grid">
 {% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
-
-## Postdoctoral researchers
-
-{% include list.html data="members" component="portrait" filter="role == 'postdoc'" %}
-
-## Graduate students
-
-{% include list.html data="members" component="portrait" filter="role == 'dphil' or role == 'graduate'" %}
-
-{% include section.html %}
+{% include list.html data="members" component="portrait" filter="role == 'postdoc' or role == 'dphil' or role == 'graduate' or role == 'undergrad' or role == 'programmer'" %}
+</div>
 
 Interested in working with us? See [Join us]({{ "join-us" | relative_url }}).
 

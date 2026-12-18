@@ -1,15 +1,15 @@
 ---
+title: Welcome
 ---
 
-# Biggin Lab
+# Welcome
 
-**Computational Biochemistry — protein dynamics and drug design**
-{:.center}
+<img class="bl-banner" src="{{ "images/lab/group-photo.jpg" | relative_url }}" alt="The Biggin Lab group">
 
 We are a computational biochemistry group in the [Department of Biochemistry, University of Oxford](https://www.bioch.ox.ac.uk/).
 We use molecular simulation, docking and free-energy methods to understand how proteins move and how small molecules bind to them.
 
-<!-- TODO: add the group photos and research graphics from the old welcome banner to images/lab/ and images/research/ -->
+<!-- TODO: add the current group photo as images/lab/group-photo.jpg (wide, roughly 10:3). For the rotating glutamate logo in the header, add images/logo.gif -->
 
 {% include section.html %}
 

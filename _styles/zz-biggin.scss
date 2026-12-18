@@ -1,0 +1,103 @@
+---
+---
+
+// Wrapped in html { } so these rules beat the template defaults whatever order the stylesheets load in.
+html {
+
+  // Biggin Lab site-wide overrides to match the look of the original Oxford page
+
+  body {
+    text-align: left;
+    font-size: 16px;
+  }
+
+  p {
+    text-align: left;
+  }
+
+  // sections: plain white, no alternating bands, less vertical padding
+  main > section:nth-of-type(odd),
+  main > section:nth-of-type(even) {
+    background: var(--background);
+  }
+
+  main > section {
+    padding-top: 10px;
+    padding-bottom: 30px;
+  }
+
+  main > section:first-of-type {
+    padding-top: 20px;
+  }
+
+  // links in content: navy, underlined, plum on hover
+  main a {
+    color: var(--primary);
+    text-underline-offset: 3px;
+  }
+
+  main a:hover {
+    color: var(--secondary);
+  }
+
+  // buttons: plum, as on the original site
+  .button {
+    background: var(--plum);
+    color: #ffffff;
+    border-radius: 6px;
+    font-weight: 700;
+  }
+
+  .button:hover {
+    background: var(--navy);
+    color: #ffffff;
+  }
+
+  .button[data-style="bare"] {
+    background: none;
+    color: var(--primary);
+  }
+
+  .button[data-style="bare"]:hover {
+    background: none;
+    color: var(--secondary);
+  }
+
+  // images and figures: rounded corners like the original welcome banner
+  main img,
+  .figure-image {
+    border-radius: var(--rounded);
+  }
+
+  // wide banner image on the welcome page
+  .bl-banner {
+    display: block;
+    width: 100%;
+    aspect-ratio: 10 / 3;
+    object-fit: cover;
+    border-radius: var(--rounded);
+    margin: 0 0 30px 0;
+  }
+
+  // cards (software page): light border instead of shadow
+  .card {
+    border: 1px solid var(--light-gray);
+    border-radius: var(--rounded);
+    box-shadow: none;
+  }
+
+  // tables (seminars page)
+  table {
+    border-collapse: collapse;
+  }
+
+  th {
+    color: var(--primary);
+  }
+
+  // horizontal rules under h2 removed (the original site has none)
+  h2 {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}

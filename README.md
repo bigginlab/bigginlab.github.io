@@ -17,8 +17,8 @@ The Biggin Lab website (Computational Biochemistry, University of Oxford), built
    git push -u origin main
    ```
 3. In the repo, open **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**. The workflows commit generated citations back to the repo.
-4. In **Settings → Pages**, set the source to **GitHub Actions**.
-5. Open the **Actions** tab and wait for the "on-push" workflow to finish. On the first run it also works out the site's URL and pulls in the publication list from ORCID.
+4. Open the **Actions** tab and wait for the workflows to finish. They create a `gh-pages` branch holding the built site.
+5. In **Settings → Pages**, set Source to **Deploy from a branch**, then choose branch **`gh-pages`** and folder **`/ (root)`**. After the first deploy the template records the site URL and rebuilds automatically.
 
 ## What goes where
 
@@ -40,7 +40,7 @@ Search the repo for `TODO` to find everything that still needs real content or i
 
 **People roles** (`role:` in each `_members/` file): `principal-investigator`, `postdoc`, `dphil`, `graduate`, `undergrad`, `programmer`. These are defined in `_data/types.yaml`.
 
-**Publications:** never edit `_data/citations.yaml` by hand. The workflow regenerates it from ORCID and `sources.yaml` on every push and once a week.
+**Publications:** `_data/sources.yaml` must always be a list. Keep `[]` in it until you add a real entry. Never edit `_data/citations.yaml` by hand. The workflow regenerates it from ORCID and `sources.yaml` on every push and once a week.
 
 ## Previewing locally
 
@@ -60,3 +60,14 @@ Put the domain (e.g. `bigginlab.bioch.ox.ac.uk`) in a file named `CNAME` at the 
 ## Branding
 
 The site doesn't use the University crest or the department logo. Only add them if the department confirms they can be used on an externally hosted site.
+
+## Look and feel
+
+The styling copies the original Oxford lab page: navy masthead and menu, a breadcrumb, navy headings, a people grid with wide rounded photos, plum buttons, and a dark navy footer with a plum stripe. The font is Arial everywhere.
+
+- Colours and fonts: `_styles/-theme.scss`
+- Header, menu and breadcrumb: `_includes/header.html` and `_styles/header.scss`
+- Footer: `_includes/footer.html` and `_styles/footer.scss`
+- People grid: `_styles/portrait.scss`
+- Everything else: `_styles/zz-biggin.scss`
+- Header logo: add `images/logo.gif` (or .png/.svg/.jpg), e.g. the rotating glutamate

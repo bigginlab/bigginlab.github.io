@@ -1,19 +1,29 @@
 ---
 ---
 
+// people cards: wide rounded photo, navy name, grey role, in a 4-column grid
+
 .portrait-wrapper {
   display: contents;
 }
 
+// grid container: wrap list includes in <div class="people-grid"> (see people/index.md)
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 36px 10px;
+  margin: 10px 0 40px 0;
+}
+
 .portrait {
   position: relative;
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
+  display: flex;
   flex-direction: column;
-  margin: 20px;
-  width: 175px;
-  max-width: calc(100% - 20px - 20px);
+  align-items: flex-start;
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  text-align: left;
   text-decoration: none;
 }
 
@@ -23,52 +33,49 @@
 
 .portrait[data-style="tiny"] {
   flex-direction: row;
+  align-items: center;
   gap: 15px;
   width: unset;
-  text-align: left;
 }
 
+// no role badge on the photo
 .portrait .icon {
-  position: absolute;
-  left: 0;
-  top: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: calc(20px + 10%);
-  aspect-ratio: 1 / 1;
-  border-radius: 999px;
-  background: var(--background);
-  box-shadow: var(--shadow);
-  transform: translate(14%, 14%);
-}
-
-.portrait[data-style="small"] .icon {
-  left: -2px;
-  top: -2px;
-}
-
-.portrait[data-style="tiny"] .icon {
   display: none;
 }
 
 .portrait-image {
   width: 100%;
-  margin-bottom: 20px;
-  aspect-ratio: 1 / 1;
-  border-radius: 999px;
+  margin-bottom: 16px;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--rounded);
   object-fit: cover;
-  box-shadow: var(--shadow);
+  box-shadow: none;
+  background: var(--background-alt);
 }
 
 .portrait[data-style="tiny"] .portrait-image {
   width: 50px;
+  aspect-ratio: 1 / 1;
+  border-radius: 999px;
   margin: 0;
 }
 
 .portrait-name {
   font-family: var(--heading);
-  font-weight: var(--semi-bold);
+  font-size: 1.4rem;
+  font-weight: var(--regular);
+  color: var(--primary);
+  line-height: 1.25;
+}
+
+.portrait:hover .portrait-name {
+  text-decoration: underline;
+}
+
+.portrait-description {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: var(--dark-gray);
 }
 
 .portrait[data-style="tiny"] {

@@ -1,6 +1,7 @@
 # site properties and page defaults
 title: Biggin Lab
-subtitle: Computational Biochemistry · University of Oxford
+title-suffix: Computational Biochemistry
+subtitle: Protein dynamics and drug design
 description: The Biggin Lab uses simulation and computational methods to study protein dynamics and drug design, in the Department of Biochemistry, University of Oxford.
 header: images/background.jpg
 footer: images/background.jpg
