@@ -61,7 +61,7 @@
   line-height: 1.25;
 }
 
-.portrait:hover .portrait-name {
+.portrait[href]:hover .portrait-name {
   text-decoration: underline;
 }
 
