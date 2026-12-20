@@ -2,7 +2,7 @@
 name: Hannah Pitchford
 image: images/people/hannah-pitchford.jpg
 order: 12
-linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
+linkedin: https://www.linkedin.com/in/hannahpitchford0808/  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: dphil
 affiliation: University of Oxford
 aliases:
@@ -13,6 +13,3 @@ aliases:
 #   github: your-username
 ---
 
-<!-- TODO: add a short bio for Hannah Pitchford: research topic, background, interests. Add a photo at images/people/hannah-pitchford.jpg and update `image:` above. -->
-
-Hannah works on ... 
