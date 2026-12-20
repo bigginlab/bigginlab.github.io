@@ -2,7 +2,7 @@
 name: Wei-Tse Hsu
 image: images/people/weitse-hsu.jpg
 order: 4
-linkedin:https://www.linkedin.com/in/wei-tse-hsu/  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
+linkedin: https://www.linkedin.com/in/wei-tse-hsu/  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: postdoc
 affiliation: University of Oxford
 aliases:

@@ -2,19 +2,17 @@
 # Each slide has either an image or a video (mp4), plus alt text and an optional caption.
 # Images are shown whole (never cropped), so any shape works.
 
-- image: images/lab/group-photo.jpg
+- image: images/carousel/group-photo.jpg
   alt: The Biggin Lab group
 
-- image: images/people/group-photo-2025-1.jpg
+- image: images/carousel/group-photo-2025-2.jpg
   alt: The Biggin Lab group, 2025
 
-- image: images/people/group-photo-2025-2.jpg
+- image: images/carousel/kainate.png
   alt: The Biggin Lab group, 2025
 
-- video: images/people/glycine-open-state-16-9.mp4
-  alt: Simulation of the glycine receptor in its open state
-  caption: Glycine receptor, open state
+- image: images/carousel/onesizedoesnotfitall.jpg
+  caption: drug discovery
 
-- video: images/people/glycine-collapsed-state-16-9.mp4
-  alt: Simulation of the glycine receptor in its collapsed state
-  caption: Glycine receptor, collapsed state
+- image: images/carousel/marton-web.png
+  caption: dynamics
