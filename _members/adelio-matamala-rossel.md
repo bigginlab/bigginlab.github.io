@@ -1,6 +1,8 @@
 ---
 name: Adelio Matamala Rossel
 image: images/people/adelio-matamala-rossel.jpg
+order: 9
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: dphil
 affiliation: University of Oxford
 aliases:

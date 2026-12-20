@@ -1,0 +1,54 @@
+name: update-seminars
+run-name: Update seminars from Oxford Events
+
+on:
+  # every day at 05:17 UTC
+  schedule:
+    - cron: "17 5 * * *"
+
+  # run manually by user (Actions tab -> update-seminars -> Run workflow)
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  update-seminars:
+    # only on the Biggin Lab repo
+    if: github.repository == 'bigginlab/bigginlab.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout main branch contents
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install -r _seminars/requirements.txt
+
+      - name: Fetch seminars
+        run: python _seminars/fetch_seminars.py
+
+      - name: Commit if changed, then rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data/seminars.yaml; then
+            echo "Seminars unchanged; nothing to do."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/seminars.yaml
+          git commit -m "Update seminars from Oxford Events"
+          git push
+          # a push made by this workflow doesn't trigger other workflows, so start the site build directly
+          gh workflow run build-site.yaml --ref main

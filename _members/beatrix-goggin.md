@@ -1,6 +1,8 @@
 ---
 name: Beatrix Goggin
 image: images/people/beatrix-goggin.jpg
+order: 8
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: dphil
 affiliation: University of Oxford
 aliases:

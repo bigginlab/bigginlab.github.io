@@ -1,6 +1,8 @@
 ---
 name: Mina Moniri
 image: images/people/mina-moniri.jpg
+order: 10
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: graduate
 affiliation: University of Oxford
 aliases:

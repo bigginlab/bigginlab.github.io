@@ -1,6 +1,8 @@
 ---
 name: Phil Biggin
 image: images/people/phil-biggin.jpg
+order: 1
+linkedin: https://www.linkedin.com/in/philbiggin  # full LinkedIn profile URL; leave blank for no link
 role: principal-investigator
 description: Professor of Computational Biochemistry; Ord Fellow and Tutor, Lady Margaret Hall
 affiliation: University of Oxford

@@ -1,6 +1,8 @@
 ---
 name: Nithishwer Mouroug Anand
 image: images/people/nithishwer-mouroug-anand.jpg
+order: 11
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: dphil
 affiliation: University of Oxford
 aliases:

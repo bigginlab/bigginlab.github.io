@@ -1,6 +1,8 @@
 ---
 name: Linda Phan
 image: images/people/linda-phan.jpg
+order: 3
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: postdoc
 affiliation: University of Oxford
 aliases:

@@ -10,9 +10,12 @@
 {% assign type = site.data.types[member.role] %}
 
 <div class="portrait-wrapper">
+  {% comment %} links out to the member's LinkedIn profile if one is set; otherwise no link {% endcomment %}
   <a
-    {% if page.slug != member.slug %}
-      href="{{ member.url | relative_url | uri_escape }}"
+    {% if member.linkedin %}
+      href="{{ member.linkedin }}"
+      target="_blank"
+      rel="noopener"
     {% endif %}
     class="portrait"
     data-style="{{ include.style }}"

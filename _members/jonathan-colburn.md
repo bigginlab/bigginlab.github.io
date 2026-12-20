@@ -1,6 +1,8 @@
 ---
 name: Jonathan Colburn
 image: images/people/jonathan-colburn.jpg
+order: 2
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: postdoc
 affiliation: University of Oxford
 aliases:

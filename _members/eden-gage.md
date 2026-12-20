@@ -1,6 +1,8 @@
 ---
 name: Eden Gage
 image: images/people/eden-gage.jpg
+order: 7
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: dphil
 affiliation: University of Oxford
 aliases:

@@ -9,11 +9,16 @@ redirect_from:
 
 # Biggin Lab Members
 
+{% comment %}
+  Members are shown in the order set by `order:` in each file in _members/
+  (PI first, then postdocs, then everyone else). Lower numbers come first.
+{% endcomment %}
+{% assign people = site.members | sort: "order" %}
+
 <div class="people-grid">
-{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
-{% include list.html data="members" component="portrait" filter="role == 'postdoc' or role == 'dphil' or role == 'graduate' or role == 'undergrad' or role == 'programmer'" %}
+{% for member in people %}
+{% include portrait.html lookup=member.slug %}
+{% endfor %}
 </div>
 
 Interested in working with us? See [Join us]({{ "join-us" | relative_url }}).
-
-<!-- TODO: the old People page had a second page of members, and no alumni list. Add anyone missing as a file in _members/ -->

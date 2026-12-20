@@ -1,6 +1,8 @@
 ---
 name: Hannah Pitchford
 image: images/people/hannah-pitchford.jpg
+order: 12
+linkedin:  # full LinkedIn profile URL, e.g. https://www.linkedin.com/in/name; leave blank for no link
 role: dphil
 affiliation: University of Oxford
 aliases:
