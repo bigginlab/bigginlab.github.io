@@ -7,7 +7,7 @@ nav:
 
 # Seminars
 
-Upcoming events in the Department of Biochemistry, from [Oxford Events](https://events.ox.ac.uk/events/search?keywords=&start=&end=&venues=&series=&departments=Biochemistry+%28Department%29&formats=&speakers=&audiences=&statuses=&hosts=&event_types=). This list updates automatically every day.
+Upcoming events in the Department of Biochemistry, from [Oxford Events](https://events.ox.ac.uk/events/search?keywords=&start=&end=&venues=&series=&departments=Biochemistry+%28Department%29&formats=&speakers=&audiences=&statuses=&hosts=&event_types=). 
 
 <script type="application/json" data-config-for="ox-events">{
 	"selections": {
