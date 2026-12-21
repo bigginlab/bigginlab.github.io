@@ -72,6 +72,10 @@
     {% elsif page.collection == "posts" %}
       <span class="bl-crumb-sep" aria-hidden="true"></span>
       <a href="{{ "/news/" | relative_url }}">News</a>
+    {% elsif page.parent %}
+      {% comment %} sub-pages: set parent (and parent_url) in the page's front matter {% endcomment %}
+      <span class="bl-crumb-sep" aria-hidden="true"></span>
+      <a href="{{ page.parent_url | default: page.dir | relative_url }}">{{ page.parent }}</a>
     {% endif %}
     <span class="bl-crumb-sep" aria-hidden="true"></span>
     <span aria-current="page">{{ page.name_display | default: page.title | default: page.name }}</span>

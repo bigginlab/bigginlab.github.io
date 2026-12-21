@@ -29,7 +29,7 @@
 
 - title: WaterDock
   image: images/fallback.svg
-  link: https://www.bioch.ox.ac.uk/bigginlab/software-and-services/waterdock
+  link: software/waterdock
   description: Predicts the location of water molecules in protein binding sites.
   tags:
     - software
