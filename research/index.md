@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Overview
 
-The research interests of the group are broadly centred on protein dynamics and drug design but with a particular interest in membrane proteins. We use and develop a variety of computational tools to improve our understanding of how ligand-binding controls conformational change in proteins. A better understanding of this should enable more rational design of drugs and treatments. Thus much of our work is in collaboration with pharmaceutical companies. We have good local computational resources, but we also make extensive use of ARCHER2 via the  <href=https://www.hecbiosim.org>HECBioSim</a> Consortium. We are also founder members of the  <href=htpps://www.ccpbiosim.org>CCPBioSim</a> - a collaborative computational project for Biomolecular simulation. The following sections provide a little more detail on the areas of current research.
+The research interests of the group are broadly centred on protein dynamics and drug design but with a particular interest in membrane proteins. We use and develop a variety of computational tools to improve our understanding of how ligand-binding controls conformational change in proteins. A better understanding of this should enable more rational design of drugs and treatments. Thus much of our work is in collaboration with pharmaceutical companies. We have good local computational resources, but we also make extensive use of ARCHER2 via the  <href="https://www.hecbiosim.org">HECBioSim</a> Consortium. We are also founder members of the  <href="https://www.ccpbiosim.org">CCPBioSim</a> - a collaborative computational project for Biomolecular simulation. The following sections provide a little more detail on the areas of current research.
 
 
 
@@ -24,7 +24,7 @@ Simulations of pH- and proton-regulated transporters (for example GkApcT) to und
 
 We have had a long-standing interest in developing and applying computational methods, including docking and molecular dynamics simulations, to receptor proteins and especially ligand-gated ion channels, such as the glutamate receptor or the glycine receptor.  In the case of the glycine receptor we were able to predict the binding mode of glycine [1] before it was confirmed by X-ray crystallography.
 
-<img "src="./research/glycine-for-web.png" width="1920" height="1080" alt="Glycine">
+<img src="./images/research/glycine-for-web.png" width="1920" height="1080" alt="Glycine">
 
 Overlay of our predicted binding mode of glycine (Yu et al. Biochemistry 2014, 53:6041-6051) with X-ray structure (Huang et al. Nature Str. & Mol. Biol., 2016, 24:277-280) solved later.
 
