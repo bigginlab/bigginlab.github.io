@@ -1,4 +1,4 @@
-Visit **[bigginlab.github.io](https://bigginlab.github.io)** 🚀
+Visit **[bigginlab.bioch.ox.ac.uk](http://bigginlab.bioch.ox.ac.uk)** 🚀
 
 # Biggin Lab website
 
