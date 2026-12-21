@@ -7,7 +7,7 @@
   group: featured
   image: images/fallback.svg
   link: https://poreanalyser.bioch.ox.ac.uk/
-  description: Web service for analysing pore dimensions of channel structures. # TODO check wording
+  description: Web service for analysing pore dimensions of channel structures. (see Seifert D and Biggin PC. Exploring the influence of pore shape on conductance and permeation. (2024) 123(18):3107-3119.  doi: 10.1016/j.bpj.2024.07.010.  
   tags:
     - web service
 
@@ -15,15 +15,7 @@
   group: featured
   image: images/fallback.svg
   link: https://noiseestimator.bioch.ox.ac.uk/
-  description: TODO, add a short description.
-  tags:
-    - web service
-
-- title: mutationmapper
-  group: featured
-  image: images/fallback.svg
-  link: http://mutationmapper.bioch.ox.ac.uk/
-  description: TODO, add a short description.
+  description: Estimates maximum performance bounds based on experimental errors for ML datasets (see Crusius D, Cipcigan F and Biggin PC.  Are we fitting data or noise? Analysing the predictive power of commonly used datasets in drug-, materials-, and molecular-discovery (2025) Faraday Discussions. 256(0):304-321.  doi: 10.1039/d4fd00091a.
   tags:
     - web service
 
@@ -40,7 +32,6 @@
   description: TODO, add a short description.
   tags:
     - software
-
 - title: JGromacs
   image: images/fallback.svg
   link: http://sbcb.bioch.ox.ac.uk/jgromacs/
