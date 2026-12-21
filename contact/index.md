@@ -29,7 +29,7 @@ nav:
   include button.html
   type="address"
   tooltip="Our location on Google Maps"
-  link="https://www.google.com/maps/search/?api=1&query=Department+of+Biochemistry+South+Parks+Road+Oxford+OX1+3QU"
+  link="https://www.google.com/maps/search/?api=1&query=bigginlab"
 %}
 
 {% include section.html %}
