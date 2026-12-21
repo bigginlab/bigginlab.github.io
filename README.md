@@ -57,10 +57,6 @@ Then open http://localhost:4000. The template's [docs](https://greene-lab.gitboo
 
 Put the domain (e.g. `bigginlab.bioch.ox.ac.uk`) in a file named `CNAME` at the repo root, and ask departmental IT to add a DNS CNAME record pointing it to `bigginlab.github.io`.
 
-## Branding
-
-The site doesn't use the University crest or the department logo. Only add them if the department confirms they can be used on an externally hosted site.
-
 ## Look and feel
 
 The styling copies the original Oxford lab page: navy masthead and menu, a breadcrumb, navy headings, a people grid with wide rounded photos, plum buttons, and a dark navy footer with a plum stripe. The font is Arial everywhere.
