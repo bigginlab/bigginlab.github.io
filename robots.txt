@@ -1,1 +1,1 @@
-Sitemap: http://bigginlab.bioch.ox.ac.uk/sitemap.xml
+Sitemap: https://bigginlab.github.io/sitemap.xml
